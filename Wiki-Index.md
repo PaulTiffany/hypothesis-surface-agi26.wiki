@@ -24,6 +24,7 @@ flowchart TD
 
 - [[Home]]: front door, thesis, and main routes.
 - [[Paper-Map]]: paper-section-to-wiki bridge.
+- [[Claim-Evidence-Map]]: major claims linked to evidence hooks and examples.
 - [[Reader-Guide]]: reading paths by time budget and background.
 - [[Reviewer-Guide]]: claims, evidence hooks, risks, and falsification checks.
 - [[Implementation-Notes]]: deterministic pipeline shape and state objects.
@@ -75,5 +76,7 @@ flowchart TD
 **Need the dense math translated?** Read [[Mathematics]], then [[Directed-Integration-under-Observer-Bounds]], then [[Fuzzy-FTC-and-Observer-Bounds]].
 
 **Need evidence hooks for review?** Read [[Reviewer-Guide]], then [[Worked-Examples]].
+
+**Need claim-by-claim support?** Read [[Claim-Evidence-Map]].
 
 **Need implementation shape?** Read [[Implementation-Notes]], then [[Gibbs-Sampling-and-Anti-Masking]].

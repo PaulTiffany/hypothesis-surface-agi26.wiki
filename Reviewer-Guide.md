@@ -3,7 +3,7 @@
 > **Quick Scan**
 > **Purpose**: Surface the paper's claims, evidence hooks, and likely review questions.
 > **Use when**: You are assessing novelty, rigor, implementation fit, or falsifiability.
-> **Best companion pages**: [[Mathematics]], [[Worked-Examples]], [[Implementation-Notes]].
+> **Best companion pages**: [[Claim-Evidence-Map]], [[Mathematics]], [[Worked-Examples]], [[Implementation-Notes]].
 
 ---
 
@@ -24,6 +24,7 @@ flowchart LR
 - **Formula sources**: [[Wiki-Index#formula-index]].
 - **Concrete examples**: [[Worked-Examples]].
 - **Falsification hooks**: [[Implementation-Notes#falsification-hooks]].
+- **Claim-by-claim evidence**: [[Claim-Evidence-Map]].
 
 ---
 
@@ -35,6 +36,8 @@ flowchart LR
 4. Voids and certificates are not just diagnostics; they generate research actions.
 5. Differentiation and integration are dual but not inverse under bounded observation.
 6. Successful greedy integration eventually forces coherent sampling over hypotheses.
+
+For a direct claim-to-evidence route, use [[Claim-Evidence-Map]].
 
 ---
 
