@@ -17,6 +17,18 @@ document -> claims -> fibers -> conflicts -> certificates + voids -> hypotheses 
 
 This corresponds to the paper's deterministic pipeline: extract claims, attach fibers, propagate confidence, score conflicts, classify certificates, map voids, rank hypotheses, and calibrate emitted language.
 
+```mermaid
+flowchart LR
+    D[Document] --> C[Claims]
+    C --> F[Fibers]
+    F --> X[Conflict scores]
+    X --> K[Certificates]
+    X --> V[Voids]
+    K --> H[Hypotheses]
+    V --> H
+    H --> A[Anti-masked report]
+```
+
 ---
 
 ## State Objects

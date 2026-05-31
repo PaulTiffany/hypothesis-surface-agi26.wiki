@@ -51,6 +51,18 @@ Formula source: main paper, Section 3.1, Definition 2 (`def:h1`).
 
 This is why the first invariant is "no bare claims." A claim without a fiber is not merely weak. It is undefined inside the framework.
 
+```mermaid
+flowchart LR
+    C[Claim] --> F[Fiber]
+    F --> S[Hypothesis Surface]
+    S --> V[Voids]
+    S --> K[Certificates]
+    V --> H[New Hypotheses]
+    K --> H
+```
+
+The surface is built from claim-fiber pairs. Voids and certificates then point the system toward new hypotheses.
+
 ---
 
 ## The Three Invariants

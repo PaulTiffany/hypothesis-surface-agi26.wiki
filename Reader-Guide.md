@@ -9,6 +9,16 @@
 
 ## Five-Minute Route
 
+```mermaid
+flowchart TD
+    A[Choose your goal] --> B{Time available}
+    B -->|5 minutes| C[Thesis plus invariants]
+    B -->|15 minutes| D[Basics plus forcing law]
+    B -->|Deep read| E[Theory route]
+    B -->|Review| F[Reviewer route]
+    B -->|Build| G[Implementation route]
+```
+
 Read:
 
 1. [[Home#one-sentence-thesis]]

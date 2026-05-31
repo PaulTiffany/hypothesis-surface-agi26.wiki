@@ -18,6 +18,16 @@ Differentiation gives detail. Integration gives navigability.
 
 The problem is that detail is not free. If the agent extracts `k` claims, it must reason about interactions among them. When those interactions become conflict-heavy, simultaneous progress becomes expensive.
 
+```mermaid
+flowchart LR
+    D[Differentiation] --> C[More claims]
+    C --> I[More interactions]
+    I --> F[Feasibility cliff]
+    F --> G[Integration]
+    G --> T[Stable channels]
+    T --> R[Directed transport]
+```
+
 ---
 
 ## The Forcing Condition

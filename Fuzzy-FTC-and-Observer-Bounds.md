@@ -21,6 +21,16 @@ The paper's epistemic setting is not ideal:
 
 So the relation becomes fuzzy.
 
+```mermaid
+flowchart LR
+    S[State] --> D[Differentiation]
+    D --> L[Local claims]
+    L --> I[Integration]
+    I --> S2[Surface]
+    S2 --> D2[Re-differentiation]
+    D2 --> R[Original structure plus residue]
+```
+
 ---
 
 ## The Paper's Intuition

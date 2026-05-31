@@ -9,6 +9,15 @@
 
 ## Example Index
 
+```mermaid
+flowchart TD
+    A[Start with fibers] --> B[Check anti-masking]
+    B --> C[Compute cliff]
+    C --> D[Compare transport]
+    D --> E[Compute Gibbs weights]
+    E --> F[Interpret residue]
+```
+
 | Example | Concept | Takeaway |
 |---------|---------|----------|
 | [[Worked-Examples#example-1-confidence-propagation]] | Claim fibers | Conclusions cannot outrun their weakest premises |

@@ -7,6 +7,17 @@
 
 ## Core Terms
 
+```mermaid
+flowchart TD
+    S[Hypothesis Surface] --> C[Claims]
+    C --> F[Fibers]
+    S --> V[Voids]
+    S --> K[Certificates]
+    K --> T[Torsion]
+    K --> N[Non-torsion]
+    S --> D[Diagnostics]
+```
+
 **Anti-masking**
 
 The invariant that expressed confidence cannot exceed internal confidence by more than a tolerance. The system may hedge but may not bluff.

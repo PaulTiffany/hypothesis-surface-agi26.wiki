@@ -32,6 +32,16 @@ Greedy ranking always chooses the highest `IG`. That is useful early. But if gre
 
 At that point, staying greedy can stall.
 
+```mermaid
+flowchart TD
+    S[Integrated surface] --> H[Candidate hypotheses]
+    H --> I[Information gain]
+    I --> G[Greedy ranking]
+    G --> L[Local saturation]
+    L --> P[Gibbs sampling]
+    A[Anti-masking] --> I
+```
+
 ---
 
 ## The Gibbs Form

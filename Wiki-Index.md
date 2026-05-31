@@ -9,6 +9,19 @@
 
 ## Page Catalog
 
+```mermaid
+flowchart TD
+    H[Home] --> R[Reader Guide]
+    H --> I[Wiki Index]
+    R --> B[Basics]
+    R --> M[Mathematics]
+    M --> D[Directed Integration]
+    M --> F[Fuzzy FTC]
+    M --> G[Gibbs Sampling]
+    I --> W[Worked Examples]
+    I --> L[Glossary]
+```
+
 | Page | Role | Read when |
 |------|------|-----------|
 | [[Home]] | Front door | You want the thesis and main routes |

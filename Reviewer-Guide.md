@@ -9,6 +9,14 @@
 
 ## What To Check First
 
+```mermaid
+flowchart LR
+    C[Core claim] --> E[Evidence hook]
+    E --> S[Source page]
+    S --> R[Review question]
+    R --> F[Falsification hook]
+```
+
 | Review question | Where to inspect |
 |-----------------|------------------|
 | What is the contribution? | [[Home#what-this-wiki-does]], [[Mathematics#what-this-section-covers]] |
