@@ -59,7 +59,7 @@ You will understand how the paper connects geometric collapse, channel formation
 Read:
 
 1. [[Reviewer-Guide]]
-2. [[Mathematics#topic-reference-table]]
+2. [[Mathematics#topic-reference]]
 3. [[Worked-Examples]]
 4. [[Implementation-Notes#diagnostics]]
 

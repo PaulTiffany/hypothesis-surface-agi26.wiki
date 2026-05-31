@@ -28,7 +28,7 @@ flowchart LR
     L --> I[Integration]
     I --> S2[Surface]
     S2 --> D2[Re-differentiation]
-    D2 --> R[Original structure plus residue]
+    D2 --> R[Structure + residue]
 ```
 
 ---

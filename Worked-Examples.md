@@ -18,14 +18,12 @@ flowchart TD
     E --> F[Interpret residue]
 ```
 
-| Example | Concept | Takeaway |
-|---------|---------|----------|
-| [[Worked-Examples#example-1-confidence-propagation]] | Claim fibers | Conclusions cannot outrun their weakest premises |
-| [[Worked-Examples#example-2-anti-masking]] | Invariant 2 | The system may hedge but may not bluff |
-| [[Worked-Examples#example-3-the-feasibility-cliff]] | Forcing condition | Small conflict increases can cause large cost jumps |
-| [[Worked-Examples#example-4-directed-vs-diffusive-transport]] | Transport | Stable channels add; unstable steps cancel |
-| [[Worked-Examples#example-5-gibbs-weights]] | Sampling | Finite temperature explores without going uniform |
-| [[Worked-Examples#example-6-fuzzy-ftc-residue]] | Fuzzy FTC | Integration leaves a productive trace |
+- [[Worked-Examples#example-1-confidence-propagation]]: conclusions cannot outrun their weakest premises.
+- [[Worked-Examples#example-2-anti-masking]]: the system may hedge but may not bluff.
+- [[Worked-Examples#example-3-the-feasibility-cliff]]: small conflict increases can cause large cost jumps.
+- [[Worked-Examples#example-4-directed-vs-diffusive-transport]]: stable channels add; unstable steps cancel.
+- [[Worked-Examples#example-5-gibbs-weights]]: finite temperature explores without going uniform.
+- [[Worked-Examples#example-6-fuzzy-ftc-residue]]: integration leaves a productive trace.
 
 ---
 

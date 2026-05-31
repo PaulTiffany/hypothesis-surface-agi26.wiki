@@ -33,23 +33,19 @@ flowchart LR
 
 ## State Objects
 
-| Object | Required fields | Why it matters |
-|--------|-----------------|----------------|
-| Claim | text, id, dependencies | Gives the surface vertices |
-| Fiber | confidence `sigma`, resolution `r`, witnesses `W` | Prevents bare assertions |
-| Certificate | claim pair or region, type, confidence | Records impossibility structure |
-| Void | neighboring claims, missing evidence type, confidence threshold | Turns absence into a research target |
-| Hypothesis | source, rank, expected information gain, fiber | Emits testable next actions |
+- **Claim**: text, id, dependencies. Gives the surface vertices.
+- **Fiber**: confidence `sigma`, resolution `r`, witnesses `W`. Prevents bare assertions.
+- **Certificate**: claim pair or region, type, confidence. Records impossibility structure.
+- **Void**: neighboring claims, missing evidence type, confidence threshold. Turns absence into a research target.
+- **Hypothesis**: source, rank, expected information gain, fiber. Emits testable next actions.
 
 ---
 
 ## Invariant Checks
 
-| Invariant | Implementation check | Failure mode |
-|-----------|----------------------|--------------|
-| No bare claims | Every claim id has a fiber | Undefined epistemic objects enter the surface |
-| Anti-masking | Expressed confidence is no greater than internal confidence plus tolerance | The system sounds more certain than its evidence |
-| Certificate classification | Every impossibility is torsion or non-torsion | The system cannot decide whether evidence can resolve the obstruction |
+- **No bare claims**: every claim id has a fiber. Failure means undefined epistemic objects enter the surface.
+- **Anti-masking**: expressed confidence is no greater than internal confidence plus tolerance. Failure means the system sounds more certain than its evidence.
+- **Certificate classification**: every impossibility is torsion or non-torsion. Failure means the system cannot decide whether evidence can resolve the obstruction.
 
 Formula source for anti-masking: main paper Section 3.2 / Eq. `eq:anti-masking`.
 
@@ -57,13 +53,11 @@ Formula source for anti-masking: main paper Section 3.2 / Eq. `eq:anti-masking`.
 
 ## Diagnostics
 
-| Diagnostic | Meaning | Used for |
-|------------|---------|----------|
-| `mu` | masking rate | Detecting overstatement in emitted hypotheses |
-| `chi` | frontier churn | Detecting unstable frontier membership |
-| `rho_hat` | collapse/regime diagnostic from prior work | Detecting proximity to the conflict cliff |
-| certificate count | number of typed impossibilities | Checking obstruction behavior across cycles |
-| void count | number of structured gaps | Checking whether integration is filling or sharpening the surface |
+- **`mu`**: masking rate. Detects overstatement in emitted hypotheses.
+- **`chi`**: frontier churn. Detects unstable frontier membership.
+- **`rho_hat`**: collapse/regime diagnostic from prior work. Detects proximity to the conflict cliff.
+- **Certificate count**: typed impossibilities. Checks obstruction behavior across cycles.
+- **Void count**: structured gaps. Checks whether integration is filling or sharpening the surface.
 
 ---
 

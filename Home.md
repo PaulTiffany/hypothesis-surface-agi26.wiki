@@ -10,13 +10,11 @@
 
 ## Start Here
 
-| If you are... | Start with | What you get |
-|---------------|------------|--------------|
-| New to the paper | [[Reader-Guide]] | A short route through the wiki by background and time budget |
-| Reviewing the submission | [[Reviewer-Guide]] | Claims, evidence hooks, falsification criteria, and where the wiki explains them |
-| Looking for a topic | [[Wiki-Index]] | A full page-by-page index with purpose and prerequisites |
-| Implementing the pipeline | [[Implementation-Notes]] | Operational loop, invariants, diagnostics, and likely extension points |
-| Stuck on notation | [[Glossary]] | Definitions for symbols, diagnostics, and core terms |
+- **New to the paper**: [[Reader-Guide]] gives short routes by time budget and background.
+- **Reviewing the submission**: [[Reviewer-Guide]] collects claims, evidence hooks, and falsification checks.
+- **Looking for a topic**: [[Wiki-Index]] maps every page and concept.
+- **Implementing the pipeline**: [[Implementation-Notes]] explains state objects, invariants, and diagnostics.
+- **Stuck on notation**: [[Glossary]] defines the core terms and symbols.
 
 ---
 
@@ -75,15 +73,15 @@ You should come away knowing why integration and differentiation are dual but no
 
 ```mermaid
 graph TD
-    A[Input document] --> B[Extract claims]
-    B --> C[Attach fibers]
-    C --> D[Score claim conflicts]
-    D --> E[Emit typed certificates]
+    A[Document] --> B[Claims]
+    B --> C[Fibers]
+    C --> D[Conflicts]
+    D --> E[Certificates]
     D --> F[Map voids]
-    E --> G[Generate hypotheses]
+    E --> G[Hypotheses]
     F --> G
-    G --> H[Apply anti-masking]
-    H --> I[Rank research actions]
+    G --> H[Anti-masking]
+    H --> I[Rank]
     I --> J[Update surface]
     J --> D
 ```
@@ -94,19 +92,17 @@ The central loop is simple: extract claims, attach epistemic status, find confli
 
 ## Page Map
 
-| Page | Core Question | Best For |
-|------|---------------|----------|
-| [[Wiki-Index]] | What pages exist and when should I read them? | Everyone |
-| [[Reader-Guide]] | What path should I follow? | First-time readers |
-| [[Reviewer-Guide]] | What should a reviewer inspect first? | Reviewers |
-| [[Implementation-Notes]] | How does the paper become a pipeline? | Implementers |
-| [[Hypothesis-Surface-Basics]] | What is a hypothesis surface? | First-time readers |
-| [[Mathematics]] | What are the main theoretical components? | Reviewers and researchers |
-| [[Directed-Integration-under-Observer-Bounds]] | Why must bounded agents integrate? | Theory readers |
-| [[Fuzzy-FTC-and-Observer-Bounds]] | Why does re-differentiation leave a residue? | Dense proof sections |
-| [[Gibbs-Sampling-and-Anti-Masking]] | Why does successful integration force sampling? | Active inference readers |
-| [[Worked-Examples]] | How do the quantities behave numerically? | Implementers and reviewers |
-| [[Glossary]] | What do the terms mean? | Everyone |
+- [[Wiki-Index]]: complete page, concept, and formula map.
+- [[Reader-Guide]]: routes by time budget and role.
+- [[Reviewer-Guide]]: review questions, evidence hooks, and risks.
+- [[Implementation-Notes]]: pipeline state, checks, and diagnostics.
+- [[Hypothesis-Surface-Basics]]: claims, fibers, voids, and invariants.
+- [[Mathematics]]: hub for the formal components.
+- [[Directed-Integration-under-Observer-Bounds]]: feasibility cliff, channels, and transport.
+- [[Fuzzy-FTC-and-Observer-Bounds]]: observer-bounded residue.
+- [[Gibbs-Sampling-and-Anti-Masking]]: sampling transition and confidence honesty.
+- [[Worked-Examples]]: numerical examples and traces.
+- [[Glossary]]: terms and symbols.
 
 ---
 

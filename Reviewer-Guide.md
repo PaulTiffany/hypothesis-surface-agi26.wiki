@@ -17,15 +17,13 @@ flowchart LR
     R --> F[Falsification hook]
 ```
 
-| Review question | Where to inspect |
-|-----------------|------------------|
-| What is the contribution? | [[Home#what-this-wiki-does]], [[Mathematics#what-this-section-covers]] |
-| What are the load-bearing invariants? | [[Hypothesis-Surface-Basics#the-three-invariants]] |
-| Why is integration forced? | [[Directed-Integration-under-Observer-Bounds#the-forcing-condition]] |
-| What exactly is measured? | [[Implementation-Notes#diagnostics]], [[Glossary#diagnostics]] |
-| Are formulas sourced? | [[Wiki-Index#formula-index]] |
-| What examples make the math concrete? | [[Worked-Examples]] |
-| What could falsify the story? | [[Implementation-Notes#falsification-hooks]] |
+- **Contribution**: [[Home#what-this-wiki-does]], then [[Mathematics#what-this-section-covers]].
+- **Load-bearing invariants**: [[Hypothesis-Surface-Basics#the-three-invariants]].
+- **Forced integration**: [[Directed-Integration-under-Observer-Bounds#the-forcing-condition]].
+- **Measured quantities**: [[Implementation-Notes#diagnostics]], then [[Glossary#diagnostics]].
+- **Formula sources**: [[Wiki-Index#formula-index]].
+- **Concrete examples**: [[Worked-Examples]].
+- **Falsification hooks**: [[Implementation-Notes#falsification-hooks]].
 
 ---
 
@@ -42,14 +40,12 @@ flowchart LR
 
 ## Evidence Hooks
 
-| Claim type | Wiki explanation | Evidence to inspect in paper/package |
-|------------|------------------|--------------------------------------|
-| Formal bound | [[Directed-Integration-under-Observer-Bounds#the-forcing-condition]] | Eq. `eq:k-scaling` and surrounding Section 4.1 |
-| Invariant effect | [[Hypothesis-Surface-Basics#the-three-invariants]] | Ablation table and masking-rate results |
-| Anti-masking | [[Worked-Examples#example-2-anti-masking]] | Eq. `eq:anti-masking`, `mu` metric, ablation |
-| Transport behavior | [[Worked-Examples#example-4-directed-vs-diffusive-transport]] | Proposition `prop:transport`, cycle sweep |
-| Gibbs transition | [[Gibbs-Sampling-and-Anti-Masking]] | Proposition `prop:gibbs`, finite-temperature study |
-| Observer residue | [[Fuzzy-FTC-and-Observer-Bounds]] | Figure 2, Theorem 1, companion proof |
+- **Formal bound**: [[Directed-Integration-under-Observer-Bounds#the-forcing-condition]]. Inspect Eq. `eq:k-scaling` and Section 4.1.
+- **Invariant effect**: [[Hypothesis-Surface-Basics#the-three-invariants]]. Inspect the ablation table and masking-rate results.
+- **Anti-masking**: [[Worked-Examples#example-2-anti-masking]]. Inspect Eq. `eq:anti-masking`, `mu`, and the ablation.
+- **Transport behavior**: [[Worked-Examples#example-4-directed-vs-diffusive-transport]]. Inspect Proposition `prop:transport` and the cycle sweep.
+- **Gibbs transition**: [[Gibbs-Sampling-and-Anti-Masking]]. Inspect Proposition `prop:gibbs` and finite-temperature study.
+- **Observer residue**: [[Fuzzy-FTC-and-Observer-Bounds]]. Inspect Figure 2, Theorem 1, and the companion proof.
 
 ---
 
