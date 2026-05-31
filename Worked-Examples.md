@@ -1,0 +1,223 @@
+# Worked Examples
+
+> **Quick Scan**
+> **For**: Readers who want numbers and concrete traces before returning to the theory.
+> **Time to first insight**: 3 minutes.
+> **Use with**: [[Mathematics]].
+
+---
+
+## Example Index
+
+| Example | Concept | Takeaway |
+|---------|---------|----------|
+| [[Worked-Examples#example-1-confidence-propagation]] | Claim fibers | Conclusions cannot outrun their weakest premises |
+| [[Worked-Examples#example-2-anti-masking]] | Invariant 2 | The system may hedge but may not bluff |
+| [[Worked-Examples#example-3-the-feasibility-cliff]] | Forcing condition | Small conflict increases can cause large cost jumps |
+| [[Worked-Examples#example-4-directed-vs-diffusive-transport]] | Transport | Stable channels add; unstable steps cancel |
+| [[Worked-Examples#example-5-gibbs-weights]] | Sampling | Finite temperature explores without going uniform |
+| [[Worked-Examples#example-6-fuzzy-ftc-residue]] | Fuzzy FTC | Integration leaves a productive trace |
+
+---
+
+## Example 1: Confidence Propagation
+
+The paper uses soft-min propagation:
+
+```text
+sigma_j <= alpha * min(sigma_i for i in deps(j))
+```
+
+Suppose:
+
+```text
+alpha = 0.8
+Claim A confidence = 0.92
+Claim B confidence = 0.55
+Claim C depends on A and B
+```
+
+Then:
+
+```text
+sigma_C <= 0.8 * min(0.92, 0.55)
+        <= 0.8 * 0.55
+        <= 0.44
+```
+
+Claim C cannot be more confident than its weakest premise. This is why fibers matter: without them, the system cannot compute the bound.
+
+---
+
+## Example 2: Anti-Masking
+
+Anti-masking requires:
+
+```text
+expressed_confidence <= internal_confidence + delta
+```
+
+Suppose:
+
+```text
+internal confidence = 0.55
+delta = 0.15
+maximum allowed expressed confidence = 0.70
+```
+
+This statement fails:
+
+```text
+"This mechanism explains cross-domain transfer."
+estimated expressed confidence = 0.90
+```
+
+This statement passes:
+
+```text
+"This mechanism may explain cross-domain transfer, pending stronger evidence."
+estimated expressed confidence = 0.65
+```
+
+The content can still be proposed. The surface only blocks overstatement.
+
+---
+
+## Example 3: The Feasibility Cliff
+
+Use:
+
+```text
+delta_min >= (tau / m) * sqrt(k / (1 - rho * (k - 1)))
+```
+
+Let:
+
+```text
+tau / m = 1
+k = 5
+rho_critical = 1 / (k - 1) = 0.25
+```
+
+At `rho = 0.20`:
+
+```text
+delta_min >= sqrt(5 / (1 - 0.20 * 4))
+          = sqrt(5 / 0.20)
+          = 5.00
+```
+
+At `rho = 0.24`:
+
+```text
+delta_min >= sqrt(5 / (1 - 0.24 * 4))
+          = sqrt(5 / 0.04)
+          = 11.18
+```
+
+Near the critical value, the same agent suddenly needs much more displacement to make simultaneous progress. That is why integration becomes forced.
+
+---
+
+## Example 4: Directed vs. Diffusive Transport
+
+Suppose each integration step has length 1.
+
+If channels are stable, the steps align:
+
+```text
+T = 8 steps
+||J_T|| = 8
+```
+
+If channels are unstable, steps scatter like a random walk:
+
+```text
+T = 8 steps
+||J_T|| approximately sqrt(8) = 2.83
+```
+
+Both runs used eight steps. The difference is whether the surface preserved direction.
+
+This is why the paper cares about invariants. They are not decorative rules; they stabilize transport.
+
+---
+
+## Example 5: Gibbs Weights
+
+Suppose:
+
+```text
+IG(h1) = 0.9
+IG(h2) = 0.7
+IG(h3) = 0.4
+```
+
+The Gibbs distribution is:
+
+```text
+p(h) = exp(beta * IG(h)) / Z
+```
+
+At `beta = 5`:
+
+```text
+raw weights = [90.0, 33.1, 7.4]
+probabilities = [0.69, 0.25, 0.06]
+```
+
+At `beta = 1`:
+
+```text
+raw weights = [2.46, 2.01, 1.49]
+probabilities = [0.41, 0.34, 0.25]
+```
+
+Lower beta does not make the system careless. It still favors high information gain, but it explores more than the greedy limit.
+
+---
+
+## Example 6: Fuzzy FTC Residue
+
+Start:
+
+```text
+S0 = messy theory fragment
+```
+
+Differentiate:
+
+```text
+D(S0) = claims + conflicts + weak regions
+```
+
+Integrate:
+
+```text
+I(D(S0)) = surface + certificates + voids + calibrated hypotheses
+```
+
+Differentiate again:
+
+```text
+D(I(D(S0))) = original claim structure + integration residue
+```
+
+The residue includes what the bounded observer did while integrating:
+
+- which voids were named,
+- which impossibilities became certificates,
+- which hypotheses were generated,
+- which confident phrases were hedged,
+- and which frontier claims moved.
+
+The residue is not a bug. It is the observable trace of bounded research.
+
+---
+
+## See Also
+
+- [[Hypothesis-Surface-Basics]]
+- [[Directed-Integration-under-Observer-Bounds]]
+- [[Gibbs-Sampling-and-Anti-Masking]]
+
