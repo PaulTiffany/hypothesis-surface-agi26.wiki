@@ -12,6 +12,7 @@
 
 - **New to the paper**: [[Reader-Guide]] gives short routes by time budget and background.
 - **Reviewing the submission**: [[Reviewer-Guide]] collects claims, evidence hooks, and falsification checks.
+- **Reading the PDF**: [[Paper-Map]] links each paper section to the right wiki page.
 - **Looking for a topic**: [[Wiki-Index]] maps every page and concept.
 - **Implementing the pipeline**: [[Implementation-Notes]] explains state objects, invariants, and diagnostics.
 - **Stuck on notation**: [[Glossary]] defines the core terms and symbols.
@@ -93,6 +94,7 @@ The central loop is simple: extract claims, attach epistemic status, find confli
 ## Page Map
 
 - [[Wiki-Index]]: complete page, concept, and formula map.
+- [[Paper-Map]]: bridge from paper sections to wiki explanations.
 - [[Reader-Guide]]: routes by time budget and role.
 - [[Reviewer-Guide]]: review questions, evidence hooks, and risks.
 - [[Implementation-Notes]]: pipeline state, checks, and diagnostics.

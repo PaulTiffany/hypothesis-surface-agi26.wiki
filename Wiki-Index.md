@@ -23,6 +23,7 @@ flowchart TD
 ```
 
 - [[Home]]: front door, thesis, and main routes.
+- [[Paper-Map]]: paper-section-to-wiki bridge.
 - [[Reader-Guide]]: reading paths by time budget and background.
 - [[Reviewer-Guide]]: claims, evidence hooks, risks, and falsification checks.
 - [[Implementation-Notes]]: deterministic pipeline shape and state objects.
@@ -68,6 +69,8 @@ flowchart TD
 ## Recommended Shortcuts
 
 **Need the paper's thesis fast?** Read [[Home#one-sentence-thesis]], then [[Hypothesis-Surface-Basics]].
+
+**Reading the PDF section by section?** Use [[Paper-Map]].
 
 **Need the dense math translated?** Read [[Mathematics]], then [[Directed-Integration-under-Observer-Bounds]], then [[Fuzzy-FTC-and-Observer-Bounds]].
 

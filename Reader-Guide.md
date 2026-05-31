@@ -91,3 +91,5 @@ Use this lookup:
 | cliff, channel, transport | [[Directed-Integration-under-Observer-Bounds]] |
 | Gibbs, beta, information gain | [[Gibbs-Sampling-and-Anti-Masking]] |
 | fuzzy FTC, observer residual | [[Fuzzy-FTC-and-Observer-Bounds]] |
+
+If you are reading the PDF and know the section number, use [[Paper-Map]].

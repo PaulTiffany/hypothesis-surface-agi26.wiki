@@ -3,6 +3,7 @@
 ### Start Here
 - [[Home]]
 - [[Wiki-Index]]
+- [[Paper-Map]]
 - [[Reader-Guide]]
 - [[Hypothesis-Surface-Basics]]
 
@@ -19,6 +20,7 @@
 
 ### Reference
 - [[Glossary]]
+- [[Paper-Map#section-map]]
 - [[Wiki-Index#page-catalog]]
 - [[Worked-Examples#example-index]]
 
