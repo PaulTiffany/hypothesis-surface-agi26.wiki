@@ -33,11 +33,15 @@ A claim never appears alone. It appears as a claim-fiber pair:
 (claim, fiber)
 ```
 
+Formula source: main paper, Section 3.1, Definition 2 (`def:h1`).
+
 The fiber records:
 
 ```text
 fiber = (sigma, r, W)
 ```
+
+Formula source: main paper, Section 3.1, Definition 2 (`def:h1`).
 
 | Symbol | Meaning | Plain-language role |
 |--------|---------|---------------------|
@@ -64,6 +68,8 @@ Expressed confidence cannot exceed internal confidence by more than a tolerance:
 ```text
 expressed_confidence <= internal_confidence + delta
 ```
+
+Formula source: main paper, Section 3.2, Invariant 2 / Eq. `eq:anti-masking`.
 
 **Intuition**: The system may hedge, but it may not bluff.
 

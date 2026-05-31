@@ -38,6 +38,8 @@ The paper's theorem says, informally:
 differentiate(integrate(state)) = original structure + observer residual
 ```
 
+Formula source: main paper, Section 4.5, Figure 2 / Theorem 1 ("Fuzzy Fundamental Theorem, Part 1; curve-local, reduced"). The full proof is cited there as the companion manuscript.
+
 That residual is not just an error term. It is the price of bounded agency.
 
 ---
@@ -100,6 +102,8 @@ D(I(D(S0))):
     - confidence was bounded by B,
     - the surface now has a research direction.
 ```
+
+Notation source: illustrative shorthand for the differentiation and integration operators discussed in main paper Section 4.5 and Figure 2.
 
 The second differentiation does not return the original untouched state. It returns the original plus the trace of integration.
 

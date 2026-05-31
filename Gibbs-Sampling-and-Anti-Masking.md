@@ -21,6 +21,8 @@ Each hypothesis has expected information gain:
 IG(h)
 ```
 
+Notation source: main paper, Section 4.4, Proposition `prop:gibbs`, where `H` is the hypothesis set and `IG(h)` is expected information gain.
+
 Greedy ranking always chooses the highest `IG`. That is useful early. But if greedy integration succeeds, it consumes the obvious opportunities:
 
 - certificates accumulate,
@@ -40,6 +42,8 @@ The paper uses the maximum-entropy distribution:
 p(h) = exp(beta * IG(h)) / Z
 Z = sum_h exp(beta * IG(h))
 ```
+
+Formula source: main paper, Section 4.4, Proposition `prop:gibbs` / Eq. `eq:gibbs`, using the maximum-entropy characterization cited there to Jaynes 1957.
 
 Where:
 
@@ -75,6 +79,8 @@ If the system overstates confidence:
 expressed_confidence > internal_confidence + delta
 ```
 
+Formula source: this is the failure case of main paper Section 3.2, Invariant 2 / Eq. `eq:anti-masking`.
+
 then information gain estimates are corrupted. The sampler will over-weight hypotheses that merely sound strong.
 
 Anti-masking keeps the measure well-posed:
@@ -104,6 +110,8 @@ weights = exp(5 * IG)
 probabilities = [0.69, 0.25, 0.06]
 ```
 
+Formula source: worked calculation from main paper Eq. `eq:gibbs`.
+
 The best hypothesis dominates.
 
 At `beta = 1`:
@@ -112,6 +120,8 @@ At `beta = 1`:
 weights = [2.46, 2.01, 1.49]
 probabilities = [0.41, 0.34, 0.25]
 ```
+
+Formula source: worked calculation from main paper Eq. `eq:gibbs`.
 
 The system still prefers high-IG hypotheses, but it gives real probability to alternatives. That is coherent exploration.
 

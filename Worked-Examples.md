@@ -28,6 +28,8 @@ The paper uses soft-min propagation:
 sigma_j <= alpha * min(sigma_i for i in deps(j))
 ```
 
+Formula source: main paper, Section 3.1, Confidence Propagation / Eq. `eq:sigma-prop`.
+
 Suppose:
 
 ```text
@@ -45,6 +47,8 @@ sigma_C <= 0.8 * min(0.92, 0.55)
         <= 0.44
 ```
 
+Formula source: worked calculation from main paper Eq. `eq:sigma-prop`.
+
 Claim C cannot be more confident than its weakest premise. This is why fibers matter: without them, the system cannot compute the bound.
 
 ---
@@ -56,6 +60,8 @@ Anti-masking requires:
 ```text
 expressed_confidence <= internal_confidence + delta
 ```
+
+Formula source: main paper, Section 3.2, Invariant 2 / Eq. `eq:anti-masking`.
 
 Suppose:
 
@@ -91,6 +97,8 @@ Use:
 delta_min >= (tau / m) * sqrt(k / (1 - rho * (k - 1)))
 ```
 
+Formula source: main paper, Section 4.1 / Eq. `eq:k-scaling`, inherited from the prior multi-constraint collapse geometry result cited there as Tiffany 2026, *Cacophony*.
+
 Let:
 
 ```text
@@ -98,6 +106,8 @@ tau / m = 1
 k = 5
 rho_critical = 1 / (k - 1) = 0.25
 ```
+
+Formula source: critical value stated immediately after main paper Eq. `eq:k-scaling`.
 
 At `rho = 0.20`:
 
@@ -114,6 +124,8 @@ delta_min >= sqrt(5 / (1 - 0.24 * 4))
           = sqrt(5 / 0.04)
           = 11.18
 ```
+
+Formula source: worked calculations from main paper Eq. `eq:k-scaling`.
 
 Near the critical value, the same agent suddenly needs much more displacement to make simultaneous progress. That is why integration becomes forced.
 
@@ -137,6 +149,8 @@ T = 8 steps
 ||J_T|| approximately sqrt(8) = 2.83
 ```
 
+Formula source: worked illustration of main paper Section 4.3, Proposition `prop:transport`.
+
 Both runs used eight steps. The difference is whether the surface preserved direction.
 
 This is why the paper cares about invariants. They are not decorative rules; they stabilize transport.
@@ -159,6 +173,8 @@ The Gibbs distribution is:
 p(h) = exp(beta * IG(h)) / Z
 ```
 
+Formula source: main paper, Section 4.4, Proposition `prop:gibbs` / Eq. `eq:gibbs`, using the Jaynes 1957 maximum-entropy characterization cited there.
+
 At `beta = 5`:
 
 ```text
@@ -172,6 +188,8 @@ At `beta = 1`:
 raw weights = [2.46, 2.01, 1.49]
 probabilities = [0.41, 0.34, 0.25]
 ```
+
+Formula source: worked calculations from main paper Eq. `eq:gibbs`.
 
 Lower beta does not make the system careless. It still favors high information gain, but it explores more than the greedy limit.
 
@@ -202,6 +220,8 @@ Differentiate again:
 ```text
 D(I(D(S0))) = original claim structure + integration residue
 ```
+
+Notation source: illustrative shorthand for main paper Section 4.5, Figure 2 / Theorem 1.
 
 The residue includes what the bounded observer did while integrating:
 

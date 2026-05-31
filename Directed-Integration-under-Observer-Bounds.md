@@ -28,6 +28,8 @@ The paper uses the bound:
 delta_min >= (tau / m) * sqrt(k / (1 - rho * (k - 1)))
 ```
 
+Formula source: main paper, Section 4.1 / Eq. `eq:k-scaling`, inherited from the multi-constraint collapse geometry result cited there as Tiffany 2026, *Cacophony*.
+
 Where:
 
 - `delta_min` is the minimum displacement needed for simultaneous progress.
@@ -65,11 +67,15 @@ The paper represents claim interactions with a matrix:
 Gamma_tilde = G_t G_t^T
 ```
 
+Formula source: main paper, Section 4.1 / Eq. `eq:gram`.
+
 This matrix records how claims interfere. From it, the paper defines a channel projector:
 
 ```text
 T_t = G_t^T Gamma_tilde^+ G_t
 ```
+
+Formula source: main paper, Section 4.1 / Eq. `eq:channel`.
 
 Plain-language translation:
 
@@ -87,6 +93,8 @@ The cumulative transport is:
 J_T = sum_{t=0}^{T-1} Delta z_t
 ```
 
+Formula source: main paper, Section 4.3 / Eq. `eq:current`.
+
 If the channels are stable, the steps point in roughly the same direction:
 
 ```text
@@ -102,6 +110,8 @@ If the channels are unstable, the steps scatter and cancel:
 ```
 
 That is diffusive transport.
+
+Formula source for the ballistic/diffusive scaling distinction: main paper, Section 4.3, Proposition `prop:transport`.
 
 The invariants maintain the channel regime:
 
@@ -121,6 +131,8 @@ The critical conflict level is:
 rho_critical = 1 / (k - 1) = 1 / 4 = 0.25
 ```
 
+Formula source: critical value stated immediately after main paper Eq. `eq:k-scaling`.
+
 At `rho = 0.20`:
 
 ```text
@@ -136,6 +148,8 @@ delta_min >= sqrt(5 / (1 - 0.24 * 4))
           = sqrt(5 / 0.04)
           = 11.18
 ```
+
+Formula source: worked calculations from main paper Eq. `eq:k-scaling`.
 
 A small increase in conflict more than doubles the required displacement. The cliff is not a rhetorical metaphor. It is the denominator going to zero.
 
