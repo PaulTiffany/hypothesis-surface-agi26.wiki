@@ -2,9 +2,21 @@
 
 > **Quick Scan**
 > **For**: AGI reviewers, researchers, implementers, and readers who want the paper's dense theoretical sections unpacked.
-> **Time to first insight**: 5 minutes. Start with [[Hypothesis-Surface-Basics]].
+> **Time to first insight**: 5 minutes. Start with [[Reader-Guide]] or jump to [[Wiki-Index]].
 > **Prerequisites**: Basic comfort with uncertainty, constraints, and hypothesis generation. The math pages explain the rest.
 > **Paper**: *The Hypothesis Surface: An Operational Epistemology for Autonomous Research*.
+
+---
+
+## Start Here
+
+| If you are... | Start with | What you get |
+|---------------|------------|--------------|
+| New to the paper | [[Reader-Guide]] | A short route through the wiki by background and time budget |
+| Reviewing the submission | [[Reviewer-Guide]] | Claims, evidence hooks, falsification criteria, and where the wiki explains them |
+| Looking for a topic | [[Wiki-Index]] | A full page-by-page index with purpose and prerequisites |
+| Implementing the pipeline | [[Implementation-Notes]] | Operational loop, invariants, diagnostics, and likely extension points |
+| Stuck on notation | [[Glossary]] | Definitions for symbols, diagnostics, and core terms |
 
 ---
 
@@ -26,6 +38,8 @@ The goal is not to replace the paper. The goal is to make the theory readable, t
 ---
 
 ## Recommended Reading Path
+
+This is the compact route. For a richer route by role, see [[Reader-Guide]].
 
 ### Stage 1: The Object
 
@@ -82,6 +96,10 @@ The central loop is simple: extract claims, attach epistemic status, find confli
 
 | Page | Core Question | Best For |
 |------|---------------|----------|
+| [[Wiki-Index]] | What pages exist and when should I read them? | Everyone |
+| [[Reader-Guide]] | What path should I follow? | First-time readers |
+| [[Reviewer-Guide]] | What should a reviewer inspect first? | Reviewers |
+| [[Implementation-Notes]] | How does the paper become a pipeline? | Implementers |
 | [[Hypothesis-Surface-Basics]] | What is a hypothesis surface? | First-time readers |
 | [[Mathematics]] | What are the main theoretical components? | Reviewers and researchers |
 | [[Directed-Integration-under-Observer-Bounds]] | Why must bounded agents integrate? | Theory readers |

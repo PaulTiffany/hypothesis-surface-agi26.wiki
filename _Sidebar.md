@@ -2,9 +2,14 @@
 
 ### Start Here
 - [[Home]]
+- [[Wiki-Index]]
+- [[Reader-Guide]]
 - [[Hypothesis-Surface-Basics]]
+
+### Reader Paths
+- [[Reviewer-Guide]]
+- [[Implementation-Notes]]
 - [[Worked-Examples]]
-- [[Glossary]]
 
 ### Theory
 - [[Mathematics]]
@@ -12,8 +17,14 @@
 - [[Fuzzy-FTC-and-Observer-Bounds]]
 - [[Gibbs-Sampling-and-Anti-Masking]]
 
-### Reader Paths
-- [[Home#recommended-reading-path]]
-- [[Mathematics#learning-path]]
+### Reference
+- [[Glossary]]
+- [[Wiki-Index#page-catalog]]
 - [[Worked-Examples#example-index]]
+
+### Quick Jumps
+- [[Hypothesis-Surface-Basics#the-three-invariants]]
+- [[Directed-Integration-under-Observer-Bounds#the-forcing-condition]]
+- [[Gibbs-Sampling-and-Anti-Masking#the-gibbs-form]]
+- [[Fuzzy-FTC-and-Observer-Bounds#the-papers-intuition]]
 
