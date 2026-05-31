@@ -50,6 +50,7 @@ flowchart TD
 - **Gibbs sampling**: [[Gibbs-Sampling-and-Anti-Masking#the-gibbs-form]], then [[Worked-Examples#example-5-gibbs-weights]].
 - **Masking rate `mu`**: [[Glossary#diagnostics]], then [[Reviewer-Guide#what-to-check-first]].
 - **Voids**: [[Hypothesis-Surface-Basics#voids]], then [[Implementation-Notes#pipeline-loop]].
+- **Full surface cycle**: [[Worked-Examples#example-7-one-cycle-through-the-surface]].
 
 ---
 

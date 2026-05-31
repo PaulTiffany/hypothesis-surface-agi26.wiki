@@ -43,7 +43,7 @@ Read [[Hypothesis-Surface-Basics#the-three-invariants]], then [[Worked-Examples#
 
 **Section 3.3: Void Cartography and Hypothesis Generation**
 
-Read [[Hypothesis-Surface-Basics#voids]] for the intuition and [[Implementation-Notes#pipeline-loop]] for the operational loop.
+Read [[Hypothesis-Surface-Basics#voids]] for the intuition, [[Implementation-Notes#pipeline-loop]] for the operational loop, and [[Worked-Examples#example-7-one-cycle-through-the-surface]] for a full trace.
 
 **Section 4.1: The Forcing Condition**
 

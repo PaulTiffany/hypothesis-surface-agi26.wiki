@@ -49,7 +49,7 @@ flowchart TD
 
 - Explanation: [[Hypothesis-Surface-Basics#voids]] and [[Implementation-Notes#pipeline-loop]].
 - Evidence hook: certificate typing, void map, and hypothesis source distribution.
-- Worked example: [[Hypothesis-Surface-Basics#worked-mini-example]].
+- Worked example: [[Worked-Examples#example-7-one-cycle-through-the-surface]].
 - Falsification angle: show that certificates and voids do not change hypothesis ranking or research direction.
 
 **Claim 5: Integration is directed when channels are stable.**

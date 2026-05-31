@@ -16,6 +16,7 @@ flowchart TD
     C --> D[Compare transport]
     D --> E[Compute Gibbs weights]
     E --> F[Interpret residue]
+    F --> G[Run one cycle]
 ```
 
 - [[Worked-Examples#example-1-confidence-propagation]]: conclusions cannot outrun their weakest premises.
@@ -24,6 +25,7 @@ flowchart TD
 - [[Worked-Examples#example-4-directed-vs-diffusive-transport]]: stable channels add; unstable steps cancel.
 - [[Worked-Examples#example-5-gibbs-weights]]: finite temperature explores without going uniform.
 - [[Worked-Examples#example-6-fuzzy-ftc-residue]]: integration leaves a productive trace.
+- [[Worked-Examples#example-7-one-cycle-through-the-surface]]: claims become fibers, voids, certificates, and hypotheses.
 
 ---
 
@@ -239,6 +241,86 @@ The residue includes what the bounded observer did while integrating:
 - and which frontier claims moved.
 
 The residue is not a bug. It is the observable trace of bounded research.
+
+---
+
+## Example 7: One Cycle through the Surface
+
+This example shows the whole surface loop in miniature. It is not a new experiment; it is a readable trace of the paper's operational pipeline.
+
+Start with three extracted claims:
+
+```text
+C1: The pipeline reduces masking.
+C2: Cross-domain transfer appears in the smoke test.
+C3: The mechanism of transfer is not established.
+```
+
+Attach fibers:
+
+```text
+fiber(C1) = (sigma=0.92, r=high, W={primary ablation})
+fiber(C2) = (sigma=0.55, r=medium, W={transfer smoke test})
+fiber(C3) = (sigma=0.30, r=low, W={missing mechanism note})
+```
+
+Formula source: claim-fiber form from main paper Section 3.1, Definition 2 (`def:h1`).
+
+Classify the surface:
+
+```text
+ground   = {C1}
+frontier = {C2}
+flow     = {C3}
+```
+
+Now score the structure:
+
+```text
+direct contradiction: none
+void: mechanism explaining C2
+certificate: none yet
+```
+
+The void produces candidate hypotheses:
+
+```text
+h1: lexical conflict features transfer after domain vocabulary is filtered
+h2: transfer fails when polarity markers invert across domains
+```
+
+Assign low initial confidence:
+
+```text
+sigma(h1) = 0.35
+sigma(h2) = 0.30
+```
+
+Apply anti-masking with `delta = 0.15`:
+
+```text
+max_expressed(h1) = 0.35 + 0.15 = 0.50
+max_expressed(h2) = 0.30 + 0.15 = 0.45
+```
+
+So the emitted language should be cautious:
+
+```text
+Pass: "A plausible mechanism is..."
+Fail: "The mechanism is..."
+```
+
+Formula source: anti-masking bound from main paper Section 3.2 / Eq. `eq:anti-masking`.
+
+After one cycle, the surface has changed:
+
+- `C1` remains ground.
+- `C2` remains frontier.
+- `C3` has become a named void rather than a vague absence.
+- `h1` and `h2` enter as low-confidence research actions.
+- The output is calibrated, not overclaimed.
+
+This is the wiki's core operational picture: integration does not pretend to know the missing mechanism. It names the void, emits bounded hypotheses, and gives the next research step.
 
 ---
 
