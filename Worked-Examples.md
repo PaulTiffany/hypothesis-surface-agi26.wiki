@@ -22,6 +22,7 @@ flowchart TD
 
 - [[Worked-Examples#worked-example-just-adding-one-role]]: "just one more role" becomes a feasibility-cliff and anti-masking example.
 - [[Worked-Examples#mutation-style-countercases]]: examples become testable by naming what would falsify them.
+- [[Wiki-as-Void-Cartography]]: the wiki itself as the meta-example of void cartography.
 - [[Worked-Examples#example-1-confidence-propagation]]: conclusions cannot outrun their weakest premises.
 - [[Worked-Examples#example-2-anti-masking]]: the system may hedge but may not bluff.
 - [[Worked-Examples#example-3-the-feasibility-cliff]]: small conflict increases can cause large cost jumps.

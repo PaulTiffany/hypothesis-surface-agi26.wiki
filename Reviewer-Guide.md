@@ -3,7 +3,7 @@
 > **Quick Scan**
 > **Purpose**: Surface the paper's claims, evidence hooks, and likely review questions.
 > **Use when**: You are assessing novelty, rigor, implementation fit, or falsifiability.
-> **Best companion pages**: [[Claim-Evidence-Map]], [[Reference-Companion-Map]], [[Mathematics]], [[Worked-Examples]], [[Implementation-Notes]].
+> **Best companion pages**: [[Claim-Evidence-Map]], [[Reference-Companion-Map]], [[Wiki-as-Void-Cartography]], [[Mathematics]], [[Worked-Examples]], [[Implementation-Notes]].
 
 ---
 
@@ -24,6 +24,7 @@ flowchart LR
 - **Formula sources**: [[Wiki-Index#formula-index]].
 - **Section 7 companion references**: [[Reference-Companion-Map]].
 - **Concrete examples**: [[Worked-Examples#worked-example-just-adding-one-role]], then [[Worked-Examples#mutation-style-countercases]].
+- **Meta-example**: [[Wiki-as-Void-Cartography]].
 - **Falsification hooks**: [[Implementation-Notes#falsification-hooks]].
 - **Claim-by-claim evidence**: [[Claim-Evidence-Map]].
 
@@ -81,6 +82,10 @@ The wiki separates the formal account from the instrumented pipeline. See [[Math
 **Concern: Are the examples cherry-picked?**
 
 The worked examples are explanatory calculations, not evidence claims. The role example gives a falsifiable sniff test for Eq. `eq:k-scaling`, and the countercases say when the example should fail. See [[Worked-Examples#worked-example-just-adding-one-role]] and [[Worked-Examples#mutation-style-countercases]].
+
+**Concern: Why is the wiki relevant to the paper?**
+
+The wiki is itself a void-cartography artifact: reviewer confusion becomes named gaps, pages, examples, and countercases. See [[Wiki-as-Void-Cartography]].
 
 **Concern: What is falsifiable?**
 

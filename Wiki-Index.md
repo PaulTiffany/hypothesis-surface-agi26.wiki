@@ -19,6 +19,7 @@ flowchart TD
     M --> F[Fuzzy FTC]
     M --> G[MaxEnt Sampling]
     I --> W[Worked Examples]
+    I --> V[Wiki as Void Cartography]
     I --> C[Reference Companion Map]
     I --> L[Glossary]
 ```
@@ -28,6 +29,7 @@ flowchart TD
 - [[Claim-Evidence-Map]]: major claims linked to evidence hooks and examples.
 - [[Reader-Guide]]: reading paths by time budget and background.
 - [[Reviewer-Guide]]: claims, evidence hooks, risks, and falsification checks.
+- [[Wiki-as-Void-Cartography]]: meta-example showing the wiki itself as a void-cartography artifact.
 - [[Reference-Companion-Map]]: Section 7 cite pairs, trade-lineage sources, and academic companion anchors.
 - [[Implementation-Notes]]: deterministic pipeline shape and state objects.
 - [[Hypothesis-Surface-Basics]]: claims, fibers, voids, and invariants in plain language.
@@ -46,6 +48,7 @@ flowchart TD
 - **Claim-fiber pair**: [[Hypothesis-Surface-Basics#the-basic-object]], then [[Worked-Examples#example-1-confidence-propagation]].
 - **Just one more role**: [[Worked-Examples#worked-example-just-adding-one-role]], then [[Directed-Integration-under-Observer-Bounds#the-forcing-condition]].
 - **Countercases**: [[Worked-Examples#mutation-style-countercases]], then [[Implementation-Notes#falsification-hooks]].
+- **Wiki as void cartography**: [[Wiki-as-Void-Cartography]], then [[Hypothesis-Surface-Basics#voids]].
 - **Certificate classification**: [[Hypothesis-Surface-Basics#3-certificate-classification]], then [[Implementation-Notes#invariant-checks]].
 - **Feasibility cliff**: [[Directed-Integration-under-Observer-Bounds#the-forcing-condition]], then [[Worked-Examples#example-3-the-feasibility-cliff]].
 - **Channel formation**: [[Directed-Integration-under-Observer-Bounds#channel-formation]], then [[Mathematics#topic-reference]].
@@ -84,6 +87,8 @@ flowchart TD
 **Need the dense math translated?** Start with [[Worked-Examples#worked-example-just-adding-one-role]], then read [[Mathematics]], [[Directed-Integration-under-Observer-Bounds]], and [[Fuzzy-FTC-and-Observer-Bounds]].
 
 **Need evidence hooks for review?** Read [[Reviewer-Guide]], then [[Worked-Examples]].
+
+**Need the meta-example?** Read [[Wiki-as-Void-Cartography]].
 
 **Need claim-by-claim support?** Read [[Claim-Evidence-Map]].
 

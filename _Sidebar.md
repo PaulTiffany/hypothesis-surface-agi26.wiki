@@ -11,6 +11,7 @@
 - [[Reviewer-Guide]]
 - [[Claim-Evidence-Map]]
 - [[Reference-Companion-Map]]
+- [[Wiki-as-Void-Cartography]]
 - [[Implementation-Notes]]
 - [[Worked-Examples]]
 - [[Worked-Examples#worked-example-just-adding-one-role]]
@@ -23,6 +24,7 @@
 
 ### Reference
 - [[Glossary]]
+- [[Wiki-as-Void-Cartography]]
 - [[Reference-Companion-Map#section-7-cite-pairs]]
 - [[Paper-Map#section-map]]
 - [[Claim-Evidence-Map#claims-and-evidence]]
