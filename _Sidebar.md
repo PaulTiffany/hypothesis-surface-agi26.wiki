@@ -18,7 +18,7 @@
 - [[Mathematics]]
 - [[Directed-Integration-under-Observer-Bounds]]
 - [[Fuzzy-FTC-and-Observer-Bounds]]
-- [[Gibbs-Sampling-and-Anti-Masking]]
+- [MaxEnt Sampling](Gibbs-Sampling-and-Anti-Masking)
 
 ### Reference
 - [[Glossary]]
@@ -31,6 +31,6 @@
 ### Quick Jumps
 - [[Hypothesis-Surface-Basics#the-three-invariants]]
 - [[Directed-Integration-under-Observer-Bounds#the-forcing-condition]]
-- [[Gibbs-Sampling-and-Anti-Masking#the-gibbs-form]]
+- [MaxEnt form](Gibbs-Sampling-and-Anti-Masking#the-maxent-form)
 - [[Fuzzy-FTC-and-Observer-Bounds#the-papers-intuition]]
 

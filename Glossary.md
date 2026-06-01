@@ -152,7 +152,7 @@ Expected information gain of hypothesis `h`.
 
 **`beta`**
 
-Inverse epistemic temperature in the Gibbs distribution. High beta is greedy; lower beta spreads probability mass.
+Inverse epistemic temperature in the Jaynes MaxEnt distribution. High beta is greedy; lower beta spreads probability mass.
 
 ---
 

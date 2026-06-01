@@ -185,5 +185,5 @@ Selection is not denial. It is an operational response to infeasible joint progr
 
 - [[Worked-Examples#example-3-the-feasibility-cliff]]
 - [[Worked-Examples#example-4-directed-vs-diffusive-transport]]
-- [[Gibbs-Sampling-and-Anti-Masking]]
+- [MaxEnt Sampling](Gibbs-Sampling-and-Anti-Masking)
 

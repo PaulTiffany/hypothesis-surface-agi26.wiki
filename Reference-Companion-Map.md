@@ -59,7 +59,7 @@ These are not part of the five Section 7 trade-companion pairs, but they are use
 |--------|------------------|----------------|
 | `tiffany2026come` | Abstract, introduction, and the Fuzzy FTC figure note | Points to the companion operational artifact used as the implementation witness. |
 | `tiffany2026companion` | Supplementary bundle reference | Points to the public companion bundle location. |
-| `jaynes1957information` | Eq. `eq:gibbs`, Section 4.4 | Sources the maximum-entropy/Gibbs characterization used in the sampling transition. |
+| `jaynes1957information` | Eq. `eq:gibbs`, Section 4.4 | Sources the maximum-entropy characterization behind the Gibbs-like sampling weights. |
 | `dempster1968generalization`, `shafer1976mathematical` | Eq. `eq:sigma-prop`, Section 3.1 | Sources the confidence-propagation analogy through Dempster-Shafer uncertainty handling. |
 | `openai2026unitdistance`, `alon2026unitdistance` | Companion only | External witness for hidden extension structure under apparent distance; not a main-paper citation pair. |
 

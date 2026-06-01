@@ -4,7 +4,7 @@
 > **For**: Reviewers, researchers, and implementers trying to decode the dense theoretical sections.
 > **Time to first insight**: 5 minutes.
 > **Prerequisites**: Algebra and basic probability. Linear algebra helps.
-> **Core claim**: The math explains why bounded agents must integrate, why integration leaves residue, and why successful integration forces coherent sampling.
+> **Core claim**: The math explains why bounded agents must integrate, why integration leaves residue, and why successful integration forces Jaynes MaxEnt-style coherent sampling.
 
 ---
 
@@ -15,7 +15,7 @@ The paper has four main mathematical moves:
 1. **Geometric forcing**: As claim conflict density rises, the cost of continued differentiation diverges.
 2. **Channel formation**: Under bounded resources, ill-conditioned claim combinations are suppressed and a smaller set of feasible directions remains.
 3. **Fuzzy fundamental theorem**: Differentiation and integration are dual, but under bounded observation they are not exact inverses.
-4. **Gibbs characterization**: Once greedy integration exhausts local improvement, continued progress requires coherent sampling over hypotheses.
+4. **MaxEnt characterization**: Once greedy integration exhausts local improvement, continued progress requires coherent sampling over hypotheses.
 
 ---
 
@@ -29,7 +29,7 @@ graph TD
     D --> E[Directed transport]
     E --> F[Voids + certs]
     F --> G[Hypotheses]
-    G --> H[Gibbs weights]
+    G --> H[MaxEnt weights]
 ```
 
 The surface begins with claim-fiber pairs. Claim interactions form a matrix. The matrix determines which directions are feasible for integration. Stable directions accumulate into directed transport. When greedy transport saturates, the next operator is sampling.
@@ -57,8 +57,8 @@ Focus: why a bounded agent cannot keep differentiating forever.
 ### Stage 3: Integration Is Productive But Imperfect
 
 - [[Fuzzy-FTC-and-Observer-Bounds]]
-- [[Gibbs-Sampling-and-Anti-Masking]]
-- [[Worked-Examples#example-5-gibbs-weights]]
+- [MaxEnt Sampling](Gibbs-Sampling-and-Anti-Masking)
+- [[Worked-Examples#example-5-maxent-weights]]
 
 Focus: why a residual remains and why sampling becomes necessary.
 
@@ -72,7 +72,7 @@ Focus: why a residual remains and why sampling becomes necessary.
 - **Forcing condition** (Section 4.1): why conflict makes endless differentiation too expensive.
 - **Channel projector** (Section 4.1): where integration can still proceed.
 - **Directed transport** (Section 4.3): how stable channels accumulate progress.
-- **Gibbs sampling** (Section 4.4): why greedy integration eventually gives way to sampling.
+- **MaxEnt sampling** (Section 4.4): why greedy integration eventually gives way to Gibbs-like finite-temperature sampling.
 - **Fuzzy FTC** (Section 4.5): why bounded observation leaves residue.
 
 ---
@@ -106,6 +106,6 @@ This wiki is not a full proof appendix. It is an intuition and worked-example co
 
 - [[Directed-Integration-under-Observer-Bounds]]
 - [[Fuzzy-FTC-and-Observer-Bounds]]
-- [[Gibbs-Sampling-and-Anti-Masking]]
+- [MaxEnt Sampling](Gibbs-Sampling-and-Anti-Masking)
 - [[Worked-Examples]]
 

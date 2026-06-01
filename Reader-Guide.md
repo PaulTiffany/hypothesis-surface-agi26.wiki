@@ -48,9 +48,9 @@ Read:
 1. [[Mathematics]]
 2. [[Directed-Integration-under-Observer-Bounds]]
 3. [[Fuzzy-FTC-and-Observer-Bounds]]
-4. [[Gibbs-Sampling-and-Anti-Masking]]
+4. [MaxEnt Sampling](Gibbs-Sampling-and-Anti-Masking)
 
-You will understand how the paper connects geometric collapse, channel formation, observer-bounded residue, and coherent sampling.
+You will understand how the paper connects geometric collapse, channel formation, observer-bounded residue, and Jaynes MaxEnt-style coherent sampling.
 
 ---
 
@@ -73,7 +73,7 @@ Read:
 
 1. [[Implementation-Notes]]
 2. [[Hypothesis-Surface-Basics#the-basic-object]]
-3. [[Gibbs-Sampling-and-Anti-Masking#anti-masking-is-load-bearing]]
+3. [Anti-masking is load-bearing](Gibbs-Sampling-and-Anti-Masking#anti-masking-is-load-bearing)
 4. [[Glossary#diagnostics]]
 
 You will understand the pipeline state, invariant checks, and diagnostics well enough to inspect or extend the implementation.
@@ -89,7 +89,7 @@ Use this lookup:
 | fiber, void, torsion, residue | [[Glossary]] |
 | confidence, anti-masking, sigma | [[Hypothesis-Surface-Basics]] |
 | cliff, channel, transport | [[Directed-Integration-under-Observer-Bounds]] |
-| Gibbs, beta, information gain | [[Gibbs-Sampling-and-Anti-Masking]] |
+| MaxEnt, Gibbs-like weights, beta, information gain | [MaxEnt Sampling](Gibbs-Sampling-and-Anti-Masking) |
 | fuzzy FTC, observer residual | [[Fuzzy-FTC-and-Observer-Bounds]] |
 
 If you are reading the PDF and know the section number, use [[Paper-Map]].

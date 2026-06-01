@@ -159,6 +159,6 @@ The trace is the whole point: certificates, voids, and calibrated hypotheses are
 ## See Also
 
 - [[Directed-Integration-under-Observer-Bounds]]
-- [[Gibbs-Sampling-and-Anti-Masking]]
+- [MaxEnt Sampling](Gibbs-Sampling-and-Anti-Masking)
 - [[Worked-Examples#example-6-fuzzy-ftc-residue]]
 

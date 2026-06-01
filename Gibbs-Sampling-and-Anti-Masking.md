@@ -1,7 +1,7 @@
-# Gibbs Sampling and Anti-Masking
+# MaxEnt Sampling and Anti-Masking
 
 > **Quick Scan**
-> **Core question**: Why does successful integration force a move from greedy ranking to coherent sampling?
+> **Core question**: Why does successful integration force a Jaynes MaxEnt move from greedy ranking to coherent sampling?
 > **Paper section**: Forcing toward Coherent Sampling.
 > **Main intuition**: Greedy integration fills the best local gaps first. Once those are exhausted, progress requires assigning probability mass to non-greedy but still informative hypotheses.
 
@@ -38,15 +38,15 @@ flowchart TD
     H --> I[Information gain]
     I --> G[Greedy ranking]
     G --> L[Local saturation]
-    L --> P[Gibbs sampling]
+    L --> P[MaxEnt sampling]
     A[Anti-masking] --> I
 ```
 
 ---
 
-## The Gibbs Form
+## The MaxEnt Form
 
-The paper uses the maximum-entropy distribution:
+The paper uses a Jaynes maximum-entropy distribution with a Gibbs-like exponential form:
 
 ```text
 p(h) = exp(beta * IG(h)) / Z
@@ -73,7 +73,7 @@ The logic is:
 2. If the pipeline works, those local hypotheses get consumed.
 3. The surface reaches a local invariant set where greedy ranking no longer improves certificates or voids.
 4. To keep making progress within the same hypothesis family, the system must give nonzero probability to submaximal candidates.
-5. That is exactly what finite-temperature Gibbs sampling does.
+5. That is exactly what finite-temperature MaxEnt weighting does.
 
 Successful integration creates the conditions under which sampling becomes necessary.
 
@@ -81,7 +81,7 @@ Successful integration creates the conditions under which sampling becomes neces
 
 ## Anti-Masking Is Load-Bearing
 
-The Gibbs distribution depends on `IG(h)`. But `IG(h)` is only meaningful if the surface's confidences are honest.
+The MaxEnt distribution depends on `IG(h)`. But `IG(h)` is only meaningful if the surface's confidences are honest.
 
 If the system overstates confidence:
 
@@ -149,13 +149,13 @@ Temperature controls probability mass over information-bearing hypotheses. It is
 
 **Pitfall: Ignoring anti-masking.**
 
-If confidence is dishonest, the Gibbs weights are not sampling epistemic value. They are sampling distorted language.
+If confidence is dishonest, the MaxEnt weights are not sampling epistemic value. They are sampling distorted language.
 
 ---
 
 ## See Also
 
-- [[Worked-Examples#example-5-gibbs-weights]]
+- [[Worked-Examples#example-5-maxent-weights]]
 - [[Fuzzy-FTC-and-Observer-Bounds]]
 - [[Hypothesis-Surface-Basics#the-three-invariants]]
 

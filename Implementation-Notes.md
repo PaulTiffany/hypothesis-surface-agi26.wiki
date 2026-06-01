@@ -93,6 +93,6 @@ These hooks mirror the paper's falsification criteria and keep the framework fro
 
 1. [[Hypothesis-Surface-Basics#the-basic-object]]
 2. [[Hypothesis-Surface-Basics#the-three-invariants]]
-3. [[Gibbs-Sampling-and-Anti-Masking#anti-masking-is-load-bearing]]
+3. [Anti-masking is load-bearing](Gibbs-Sampling-and-Anti-Masking#anti-masking-is-load-bearing)
 4. [[Worked-Examples#example-2-anti-masking]]
 5. [[Glossary#diagnostics]]

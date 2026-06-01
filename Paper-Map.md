@@ -15,7 +15,7 @@ flowchart TD
     B --> C[Invariants]
     C --> D[Directed integration]
     D --> E[Fuzzy FTC]
-    D --> F[Gibbs sampling]
+    D --> F[MaxEnt sampling]
     C --> G[Implementation]
     G --> H[Evaluation]
     H --> I[Reviewer guide]
@@ -59,7 +59,7 @@ Read [[Directed-Integration-under-Observer-Bounds#directed-vs-diffusive-transpor
 
 **Section 4.4: Forcing toward Coherent Sampling**
 
-Read [[Gibbs-Sampling-and-Anti-Masking]], then [[Worked-Examples#example-5-gibbs-weights]].
+Read [MaxEnt Sampling](Gibbs-Sampling-and-Anti-Masking), then [[Worked-Examples#example-5-maxent-weights]].
 
 **Section 4.5: The Fuzzy Fundamental Theorem**
 

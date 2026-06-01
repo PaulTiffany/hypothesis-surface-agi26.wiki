@@ -17,7 +17,7 @@ flowchart TD
     R --> M[Mathematics]
     M --> D[Directed Integration]
     M --> F[Fuzzy FTC]
-    M --> G[Gibbs Sampling]
+    M --> G[MaxEnt Sampling]
     I --> W[Worked Examples]
     I --> C[Reference Companion Map]
     I --> L[Glossary]
@@ -34,7 +34,7 @@ flowchart TD
 - [[Mathematics]]: formal components in one place.
 - [[Directed-Integration-under-Observer-Bounds]]: feasibility cliff, channels, and transport.
 - [[Fuzzy-FTC-and-Observer-Bounds]]: the "dual but not inverse" result.
-- [[Gibbs-Sampling-and-Anti-Masking]]: Gibbs distribution and anti-masking connection.
+- [MaxEnt Sampling](Gibbs-Sampling-and-Anti-Masking): Jaynes MaxEnt distribution and anti-masking connection.
 - [[Worked-Examples]]: concrete calculations before returning to theory.
 - [[Glossary]]: quick term and symbol reference.
 
@@ -49,7 +49,7 @@ flowchart TD
 - **Channel formation**: [[Directed-Integration-under-Observer-Bounds#channel-formation]], then [[Mathematics#topic-reference]].
 - **Directed transport**: [[Directed-Integration-under-Observer-Bounds#directed-vs-diffusive-transport]], then [[Worked-Examples#example-4-directed-vs-diffusive-transport]].
 - **Fuzzy FTC residue**: [[Fuzzy-FTC-and-Observer-Bounds]], then [[Worked-Examples#example-6-fuzzy-ftc-residue]].
-- **Gibbs sampling**: [[Gibbs-Sampling-and-Anti-Masking#the-gibbs-form]], then [[Worked-Examples#example-5-gibbs-weights]].
+- **MaxEnt sampling**: [MaxEnt form](Gibbs-Sampling-and-Anti-Masking#the-maxent-form), then [[Worked-Examples#example-5-maxent-weights]].
 - **Cognitive synergy**: [[Reference-Companion-Map#section-7-cite-pairs]], then [[Glossary#discussion-terms]].
 - **Hard-to-vary criterion**: [[Reference-Companion-Map#section-7-cite-pairs]], then [[Worked-Examples#example-8-section-7-cite-pair-trace]].
 - **Data activism**: [[Reference-Companion-Map#section-7-cite-pairs]], then [[Hypothesis-Surface-Basics#voids]].
@@ -68,7 +68,7 @@ flowchart TD
 - `Gamma_tilde = G_t G_t^T`: [[Directed-Integration-under-Observer-Bounds#channel-formation]].
 - `T_t = G_t^T Gamma_tilde^+ G_t`: [[Directed-Integration-under-Observer-Bounds#channel-formation]].
 - `J_T = sum Delta z_t`: [[Directed-Integration-under-Observer-Bounds#directed-vs-diffusive-transport]].
-- `p(h) = exp(beta * IG(h)) / Z`: [[Gibbs-Sampling-and-Anti-Masking#the-gibbs-form]].
+- `p(h) = exp(beta * IG(h)) / Z`: [MaxEnt form](Gibbs-Sampling-and-Anti-Masking#the-maxent-form).
 - `differentiate(integrate(state)) = ...`: [[Fuzzy-FTC-and-Observer-Bounds#the-papers-intuition]].
 
 ---
@@ -87,4 +87,4 @@ flowchart TD
 
 **Need Section 7 source support?** Read [[Reference-Companion-Map]].
 
-**Need implementation shape?** Read [[Implementation-Notes]], then [[Gibbs-Sampling-and-Anti-Masking]].
+**Need implementation shape?** Read [[Implementation-Notes]], then [MaxEnt Sampling](Gibbs-Sampling-and-Anti-Masking).

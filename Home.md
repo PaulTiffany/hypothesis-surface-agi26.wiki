@@ -65,9 +65,9 @@ You should come away knowing why conflict density creates a feasibility cliff, w
 Read these if you want the paper's dense theoretical sections translated into intuition and examples.
 
 - [[Fuzzy-FTC-and-Observer-Bounds]]
-- [[Gibbs-Sampling-and-Anti-Masking]]
+- [MaxEnt Sampling](Gibbs-Sampling-and-Anti-Masking)
 
-You should come away knowing why integration and differentiation are dual but not inverse, why a residue remains under bounded observation, and why successful greedy integration eventually forces coherent sampling.
+You should come away knowing why integration and differentiation are dual but not inverse, why a residue remains under bounded observation, and why successful greedy integration eventually forces Jaynes MaxEnt-style coherent sampling.
 
 ---
 
@@ -104,7 +104,7 @@ The central loop is simple: extract claims, attach epistemic status, find confli
 - [[Mathematics]]: hub for the formal components.
 - [[Directed-Integration-under-Observer-Bounds]]: feasibility cliff, channels, and transport.
 - [[Fuzzy-FTC-and-Observer-Bounds]]: observer-bounded residue.
-- [[Gibbs-Sampling-and-Anti-Masking]]: sampling transition and confidence honesty.
+- [MaxEnt Sampling](Gibbs-Sampling-and-Anti-Masking): sampling transition and confidence honesty.
 - [[Worked-Examples]]: numerical examples and traces.
 - [[Glossary]]: terms and symbols.
 

@@ -41,7 +41,7 @@ flowchart TD
 
 **Claim 3: Anti-masking is load-bearing.**
 
-- Explanation: [[Hypothesis-Surface-Basics#2-anti-masking]] and [[Gibbs-Sampling-and-Anti-Masking#anti-masking-is-load-bearing]].
+- Explanation: [[Hypothesis-Surface-Basics#2-anti-masking]] and [Anti-masking is load-bearing](Gibbs-Sampling-and-Anti-Masking#anti-masking-is-load-bearing).
 - Evidence hook: Eq. `eq:anti-masking`, masking rate `mu`, and the ablation where anti-masking is disabled.
 - Worked example: [[Worked-Examples#example-2-anti-masking]].
 - Falsification angle: show stable integration with overconfident emissions, or show `mu = 0` failing to improve integration behavior.
@@ -67,11 +67,11 @@ flowchart TD
 - Worked example: [[Worked-Examples#example-6-fuzzy-ftc-residue]].
 - Falsification angle: show exact recovery under bounded observation with no observer residual.
 
-**Claim 7: Successful greedy integration forces coherent sampling.**
+**Claim 7: Successful greedy integration forces MaxEnt-style coherent sampling.**
 
-- Explanation: [[Gibbs-Sampling-and-Anti-Masking]].
-- Evidence hook: Proposition `prop:gibbs`, Eq. `eq:gibbs`, and finite-temperature behavior.
-- Worked example: [[Worked-Examples#example-5-gibbs-weights]].
+- Explanation: [MaxEnt Sampling](Gibbs-Sampling-and-Anti-Masking).
+- Evidence hook: Proposition `prop:gibbs`, Eq. `eq:gibbs`, Jaynes 1957, and finite-temperature behavior.
+- Worked example: [[Worked-Examples#example-5-maxent-weights]].
 - Falsification angle: show greedy ranking never saturates, or finite-temperature sampling is uniformly worse across domains and seeds.
 
 **Claim 8: Section 7 boundary examples instantiate the surface dynamics.**

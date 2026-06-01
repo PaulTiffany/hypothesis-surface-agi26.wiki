@@ -36,7 +36,7 @@ flowchart LR
 3. No bare claims, anti-masking, and certificate classification act as integrability conditions.
 4. Voids and certificates are not just diagnostics; they generate research actions.
 5. Differentiation and integration are dual but not inverse under bounded observation.
-6. Successful greedy integration eventually forces coherent sampling over hypotheses.
+6. Successful greedy integration eventually forces Jaynes MaxEnt-style coherent sampling over hypotheses.
 
 For a direct claim-to-evidence route, use [[Claim-Evidence-Map]].
 
@@ -48,7 +48,7 @@ For a direct claim-to-evidence route, use [[Claim-Evidence-Map]].
 - **Invariant effect**: [[Hypothesis-Surface-Basics#the-three-invariants]]. Inspect the ablation table and masking-rate results.
 - **Anti-masking**: [[Worked-Examples#example-2-anti-masking]]. Inspect Eq. `eq:anti-masking`, `mu`, and the ablation.
 - **Transport behavior**: [[Worked-Examples#example-4-directed-vs-diffusive-transport]]. Inspect Proposition `prop:transport` and the cycle sweep.
-- **Gibbs transition**: [[Gibbs-Sampling-and-Anti-Masking]]. Inspect Proposition `prop:gibbs` and finite-temperature study.
+- **MaxEnt transition**: [MaxEnt Sampling](Gibbs-Sampling-and-Anti-Masking). Inspect Proposition `prop:gibbs`, Jaynes 1957, and finite-temperature study.
 - **Observer residue**: [[Fuzzy-FTC-and-Observer-Bounds]]. Inspect Figure 2, Theorem 1, and the companion proof.
 - **Discussion anchors**: [[Reference-Companion-Map]]. Inspect the Section 7 cite pairs before treating the discussion paragraphs as loose analogy.
 

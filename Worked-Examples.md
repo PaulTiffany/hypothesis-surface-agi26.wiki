@@ -14,7 +14,7 @@ flowchart TD
     A[Start with fibers] --> B[Check anti-masking]
     B --> C[Compute cliff]
     C --> D[Compare transport]
-    D --> E[Compute Gibbs weights]
+    D --> E[Compute MaxEnt weights]
     E --> F[Interpret residue]
     F --> G[Run one cycle]
     G --> H[Trace cite pairs]
@@ -24,7 +24,7 @@ flowchart TD
 - [[Worked-Examples#example-2-anti-masking]]: the system may hedge but may not bluff.
 - [[Worked-Examples#example-3-the-feasibility-cliff]]: small conflict increases can cause large cost jumps.
 - [[Worked-Examples#example-4-directed-vs-diffusive-transport]]: stable channels add; unstable steps cancel.
-- [[Worked-Examples#example-5-gibbs-weights]]: finite temperature explores without going uniform.
+- [[Worked-Examples#example-5-maxent-weights]]: finite temperature explores without going uniform.
 - [[Worked-Examples#example-6-fuzzy-ftc-residue]]: integration leaves a productive trace.
 - [[Worked-Examples#example-7-one-cycle-through-the-surface]]: claims become fibers, voids, certificates, and hypotheses.
 - [[Worked-Examples#example-8-section-7-cite-pair-trace]]: discussion references become operational surface claims.
@@ -168,7 +168,7 @@ This is why the paper cares about invariants. They are not decorative rules; the
 
 ---
 
-## Example 5: Gibbs Weights
+## Example 5: MaxEnt Weights
 
 Suppose:
 
@@ -178,7 +178,7 @@ IG(h2) = 0.7
 IG(h3) = 0.4
 ```
 
-The Gibbs distribution is:
+The Jaynes MaxEnt distribution has a Gibbs-like exponential form:
 
 ```text
 p(h) = exp(beta * IG(h)) / Z
@@ -377,6 +377,6 @@ The same trace applies to the other Section 7 pairs in [[Reference-Companion-Map
 
 - [[Hypothesis-Surface-Basics]]
 - [[Directed-Integration-under-Observer-Bounds]]
-- [[Gibbs-Sampling-and-Anti-Masking]]
+- [MaxEnt Sampling](Gibbs-Sampling-and-Anti-Masking)
 - [[Reference-Companion-Map]]
 
