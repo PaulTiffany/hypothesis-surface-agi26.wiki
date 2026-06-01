@@ -30,7 +30,7 @@ flowchart TD
 - Explanation: [[Directed-Integration-under-Observer-Bounds#the-forcing-condition]].
 - Evidence hook: Eq. `eq:k-scaling` and the critical value `rho = 1 / (k - 1)`.
 - Worked example: [[Worked-Examples#worked-example-just-adding-one-role]], then [[Worked-Examples#example-3-the-feasibility-cliff]].
-- Falsification angle: find inputs where the predicted cliff does not raise integration cost under bounded resources.
+- Falsification angle: find inputs where the predicted cliff does not raise integration cost under bounded resources; see [[Worked-Examples#mutation-style-countercases]].
 
 **Claim 2: A claim must carry a fiber.**
 

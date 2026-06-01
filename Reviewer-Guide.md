@@ -23,7 +23,7 @@ flowchart LR
 - **Measured quantities**: [[Implementation-Notes#diagnostics]], then [[Glossary#diagnostics]].
 - **Formula sources**: [[Wiki-Index#formula-index]].
 - **Section 7 companion references**: [[Reference-Companion-Map]].
-- **Concrete examples**: [[Worked-Examples#worked-example-just-adding-one-role]], then [[Worked-Examples]].
+- **Concrete examples**: [[Worked-Examples#worked-example-just-adding-one-role]], then [[Worked-Examples#mutation-style-countercases]].
 - **Falsification hooks**: [[Implementation-Notes#falsification-hooks]].
 - **Claim-by-claim evidence**: [[Claim-Evidence-Map]].
 
@@ -80,11 +80,11 @@ The wiki separates the formal account from the instrumented pipeline. See [[Math
 
 **Concern: Are the examples cherry-picked?**
 
-The worked examples are explanatory calculations, not evidence claims. The role example gives a falsifiable sniff test for Eq. `eq:k-scaling`; the other examples cite the relevant paper equations and propositions. See [[Worked-Examples#worked-example-just-adding-one-role]] and [[Worked-Examples]].
+The worked examples are explanatory calculations, not evidence claims. The role example gives a falsifiable sniff test for Eq. `eq:k-scaling`, and the countercases say when the example should fail. See [[Worked-Examples#worked-example-just-adding-one-role]] and [[Worked-Examples#mutation-style-countercases]].
 
 **Concern: What is falsifiable?**
 
-The paper gives mechanism-level falsification hooks: anti-masking should prevent divergence under channel-regime conditions; certificates should not decrease across cycles; directed transport should not appear when invariants fail. See [[Implementation-Notes#falsification-hooks]].
+The paper gives mechanism-level falsification hooks: anti-masking should prevent divergence under channel-regime conditions; certificates should not decrease across cycles; directed transport should not appear when invariants fail. The wiki adds mutation-style countercases to keep the worked examples testable. See [[Implementation-Notes#falsification-hooks]] and [[Worked-Examples#mutation-style-countercases]].
 
 ---
 

@@ -45,6 +45,7 @@ flowchart TD
 - **Anti-masking**: [[Hypothesis-Surface-Basics#2-anti-masking]], then [[Worked-Examples#example-2-anti-masking]].
 - **Claim-fiber pair**: [[Hypothesis-Surface-Basics#the-basic-object]], then [[Worked-Examples#example-1-confidence-propagation]].
 - **Just one more role**: [[Worked-Examples#worked-example-just-adding-one-role]], then [[Directed-Integration-under-Observer-Bounds#the-forcing-condition]].
+- **Countercases**: [[Worked-Examples#mutation-style-countercases]], then [[Implementation-Notes#falsification-hooks]].
 - **Certificate classification**: [[Hypothesis-Surface-Basics#3-certificate-classification]], then [[Implementation-Notes#invariant-checks]].
 - **Feasibility cliff**: [[Directed-Integration-under-Observer-Bounds#the-forcing-condition]], then [[Worked-Examples#example-3-the-feasibility-cliff]].
 - **Channel formation**: [[Directed-Integration-under-Observer-Bounds#channel-formation]], then [[Mathematics#topic-reference]].

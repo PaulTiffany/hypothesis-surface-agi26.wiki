@@ -21,6 +21,7 @@ flowchart TD
 ```
 
 - [[Worked-Examples#worked-example-just-adding-one-role]]: "just one more role" becomes a feasibility-cliff and anti-masking example.
+- [[Worked-Examples#mutation-style-countercases]]: examples become testable by naming what would falsify them.
 - [[Worked-Examples#example-1-confidence-propagation]]: conclusions cannot outrun their weakest premises.
 - [[Worked-Examples#example-2-anti-masking]]: the system may hedge but may not bluff.
 - [[Worked-Examples#example-3-the-feasibility-cliff]]: small conflict increases can cause large cost jumps.
@@ -271,6 +272,46 @@ This is the same principle in another domain: local coherence can be purchased a
 ### One-Line Takeaway
 
 > "Just one more" is honest only at low `rho`. At high `rho`, the right answer is: first, integrate the void.
+
+---
+
+## Mutation-Style Countercases
+
+Reviewer 1 asked for intuitive explanations and worked examples. A worked example is stronger when it also gives countercases: small mutations that should break the explanation if the theory is doing real work.
+
+This is the backwards version of the example. Instead of asking "how does the framework explain the role request?", ask "what change would make the framework's prediction fail?"
+
+```mermaid
+flowchart LR
+    A[Worked example] --> B[Prediction]
+    B --> C[Mutation]
+    C --> D{Still predicts?}
+    D -->|yes| E[Stronger example]
+    D -->|no| F[Boundary found]
+```
+
+### Countercases For The Role Example
+
+| Mutation | Expected result | What it tests |
+|----------|-----------------|---------------|
+| `rho` is near zero because roles are strictly scoped and do not share permissions | Adding one role should remain close to the flat estimate | The cliff should not appear without interaction density. |
+| The system already has ABAC or policy-as-data | Adding role-like behavior should be cheap because the missing abstraction has been integrated | The void diagnosis should disappear after the abstraction exists. |
+| Role count `k` is high but roles are generated from one declarative template | Pairwise documentation and test cost should not grow as fast as raw `k(k-1)/2` | The relevant `k` is effective interacting claims, not string count. |
+| The manager says "10 minutes for declaration only; integration estimate pending" | No anti-masking violation | The problem is overstatement, not optimism. |
+| Role 21 ships in 10 minutes with `rho * (k - 1) > 0.9` and no hidden cleanup | The feasibility-cliff prediction fails for that case | The sniff test must be allowed to lose. |
+
+These are not extra decoration. They keep the wiki from becoming only a set of analogies. The role example is useful because it names both the prediction and the cases where the prediction should weaken.
+
+### Countercase Pattern For Any Worked Example
+
+Use this checklist:
+
+1. **Remove the interaction**: if the effect remains with `rho ~= 0`, the cliff story is probably overfitting.
+2. **Add the missing abstraction**: if the void has been integrated, repeated local fixes should become cheaper.
+3. **Separate declaration from integration**: if the claim is only about syntax, do not score it as a surface claim.
+4. **Let the prediction fail**: a worked example should include at least one concrete condition under which the framework would be wrong.
+
+Mutation-style countercases are the testing complement to intuitive examples. The example makes the theory feel real; the countercase keeps it honest.
 
 ---
 
