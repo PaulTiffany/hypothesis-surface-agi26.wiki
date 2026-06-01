@@ -11,7 +11,7 @@
 
 ```mermaid
 flowchart TD
-    A[Start with fibers] --> B[Check anti-masking]
+    A[Start with the role story] --> B[Count interactions]
     B --> C[Compute cliff]
     C --> D[Compare transport]
     D --> E[Compute MaxEnt weights]
@@ -20,6 +20,7 @@ flowchart TD
     G --> H[Trace cite pairs]
 ```
 
+- [[Worked-Examples#worked-example-just-adding-one-role]]: "just one more role" becomes a feasibility-cliff and anti-masking example.
 - [[Worked-Examples#example-1-confidence-propagation]]: conclusions cannot outrun their weakest premises.
 - [[Worked-Examples#example-2-anti-masking]]: the system may hedge but may not bluff.
 - [[Worked-Examples#example-3-the-feasibility-cliff]]: small conflict increases can cause large cost jumps.
@@ -28,6 +29,248 @@ flowchart TD
 - [[Worked-Examples#example-6-fuzzy-ftc-residue]]: integration leaves a productive trace.
 - [[Worked-Examples#example-7-one-cycle-through-the-surface]]: claims become fibers, voids, certificates, and hypotheses.
 - [[Worked-Examples#example-8-section-7-cite-pair-trace]]: discussion references become operational surface claims.
+
+---
+
+## Worked Example: Just Adding One Role
+
+> "Paul, this should take 10 minutes. It's just adding one new role."
+
+It is rarely 10 minutes.
+
+The request sounds small because the visible edit is small. Add a record. Maybe write one test. Ship it. That model treats the marginal cost as flat: `O(1)`, independent of how many roles already exist.
+
+The Hypothesis Surface predicts a different shape. A new role is not just a new item. It is a new [claim](Glossary#claims) entering a surface of existing [claims](Glossary#claims), [fibers](Glossary#fibers), constraints, tests, policies, and docs. The work is the [integration](Glossary#integration), not the declaration.
+
+### What The Request Counts
+
+- Declare one new role record.
+- Add or update one test.
+- Maybe update one enum, fixture, or seed file.
+
+That is the flat estimate:
+
+```text
+cost(add role) ~= constant
+```
+
+### What The Request Does Not Count
+
+For every existing role `r_i`, the new role `r_new` may interact with `r_i` through:
+
+- shared permissions and least-privilege boundaries,
+- overlapping policies and precedence rules,
+- approval workflows where approvers also use roles,
+- onboarding docs that enumerate role behavior,
+- existing tests with assumptions about role count, identity, or permission shape,
+- monitoring and audit dashboards,
+- group memberships,
+- automation scripts that enumerate or branch on roles.
+
+The cost is not in declaring `r_new`. The cost is in integrating `r_new` into a system that already carries `k` interacting objects.
+
+### Pairwise Interaction Shock
+
+Each role is a node. Each possible interaction is an edge. A complete role interaction graph with `n` roles has:
+
+```text
+edge_count = n * (n - 1) / 2
+```
+
+```mermaid
+flowchart LR
+    subgraph K3["3 roles: 3 possible interactions"]
+        A1[R1] --- A2[R2]
+        A2 --- A3[R3]
+        A1 --- A3
+    end
+
+    subgraph K5["5 roles: 10 possible interactions"]
+        B1[R1] --- B2[R2]
+        B1 --- B3[R3]
+        B1 --- B4[R4]
+        B1 --- B5[R5]
+        B2 --- B3
+        B2 --- B4
+        B2 --- B5
+        B3 --- B4
+        B3 --- B5
+        B4 --- B5
+    end
+
+    subgraph K10["10 roles"]
+        C[45 possible interactions]
+    end
+
+    subgraph K20["20 roles"]
+        D[190 possible interactions]
+    end
+```
+
+The new role adds `k` new pairwise checks immediately. Worse, some of those checks are not independent. Permissions affect docs, docs affect tests, tests affect automation, and automation affects audit expectations.
+
+### The Framework's Prediction
+
+The displacement bound from the paper's forcing condition is:
+
+```text
+delta_min >= (tau / m) * sqrt(k / (1 - rho * (k - 1)))
+```
+
+Formula source: main paper, Section 4.1 / Eq. `eq:k-scaling`, inherited from the multi-constraint collapse geometry result cited there as Tiffany 2026, *Cacophony*.
+
+Where:
+
+- `tau / m` is the agent's effective per-step effort scale,
+- `k` is the active claim count,
+- `rho` is average conflict density,
+- `1 / (1 - rho * (k - 1))` is the amplification factor.
+
+The denominator goes to zero when:
+
+```text
+rho = 1 / (k - 1)
+```
+
+That is the cliff. Near the cliff, the "one more role" request stops being a local edit and starts forcing a schema integration problem.
+
+Suppose the current system has 20 roles and role pairs overlap or conflict about 5% of the time:
+
+```text
+k = 20
+rho = 0.05
+rho * (k - 1) = 0.95
+delta_min >= sqrt(20 / (1 - 0.95))
+          >= sqrt(400)
+          >= 20
+```
+
+The current surface is already at a 20x effort multiplier. If adding role 21 makes the active count `k = 21` at the same `rho`, the denominator becomes:
+
+```text
+1 - 0.05 * (21 - 1) = 0
+```
+
+The old schema cannot absorb the request. The honest prediction is not "10 minutes." It is "this may force a refactor."
+
+### Cliff Sniff Test
+
+Use this rough table before accepting the flat estimate:
+
+| Conflict density `rho` | Critical role count `1 / rho + 1` | What it means |
+|------------------------|------------------------------------|---------------|
+| `0.20` | `6` | A small role set can already be brittle. |
+| `0.10` | `11` | The cliff arrives around the second team-sized permission model. |
+| `0.05` | `21` | A system can feel fine for years, then suddenly every "small" role request is expensive. |
+
+```mermaid
+xychart-beta
+    title "Displacement Bound, tau/m = 1"
+    x-axis "active roles k" [1, 3, 5, 8, 10, 15, 20]
+    y-axis "delta_min, capped near cliff" 0 --> 25
+    line "rho = 0.05" [1.0, 1.8, 2.5, 3.4, 4.3, 7.1, 20.0]
+    line "rho = 0.10" [1.0, 1.9, 2.9, 5.2, 10.0, 25.0, 25.0]
+    line "rho = 0.20" [1.0, 2.2, 5.0, 25.0, 25.0, 25.0, 25.0]
+```
+
+The plotted values are illustrative and capped after the cliff so the shape remains readable. The important pattern is the vertical turn: higher `rho` reaches the cliff at lower `k`.
+
+### Anti-Masking Violation
+
+The "10 minutes" estimate is an expressed confidence: `sigma_hat`.
+
+The substantiated estimate from the flat model is much weaker: `sigma`. It only supports "10 minutes if declaration is the only task." The gap is a [masking](Glossary#masking-rate) problem.
+
+Invariant 2 forbids overstatement:
+
+```text
+sigma_hat <= sigma + delta
+```
+
+Formula source: main paper, Section 3.2 / Eq. `eq:anti-masking`.
+
+```mermaid
+flowchart LR
+    A[Flat estimate: 10 minutes] --> B{What did it count?}
+    B --> C[Role declaration]
+    B --> D[One happy-path test]
+    B -. omitted .-> E[Permission interactions]
+    B -. omitted .-> F[Docs + workflows]
+    B -. omitted .-> G[Audit + automation]
+    C --> H[Low substantiated sigma]
+    D --> H
+    E --> I[Higher integration uncertainty]
+    F --> I
+    G --> I
+    H --> J[Anti-masking check]
+    I --> J
+    J --> K[Honest estimate range]
+```
+
+The honest estimate is:
+
+```text
+"It is 10 minutes if we ignore integration.
+It may be days if the role graph is near the cliff.
+Let me estimate rho before committing."
+```
+
+### The Void This Reveals
+
+A growing role schema with high `rho` points to a [void](Glossary#voids): the abstraction the schema lacks.
+
+The right question is not "how do we add one more role?" The right question is:
+
+```text
+What concept is missing such that we keep needing new roles?
+```
+
+Common voids in high-`rho` role schemas:
+
+- Missing attribute-based access control layer: roles should compose, not multiply.
+- Missing policy-as-data abstraction: policies should be declarative, not embedded in role definitions.
+- Missing scope primitive: the same role applied to different scopes should not require different roles.
+- Missing temporal validity: roles that should expire should not become permanent categories.
+
+Naming the void is the research direction. In the paper's Section 3.3, [void cartography](Hypothesis-Surface-Basics#voids) turns structured absence into candidate hypotheses.
+
+### Three Honest Responses
+
+1. **Honest estimate.** "If integration is needed, it is longer. Let me check `rho`."
+2. **Refactor first.** If `rho * (k - 1)` is near 1, the cliff is here. Redesign the schema first; then roles 21, 22, and 23 may actually become cheap.
+3. **Integrate the void.** If the schema is missing ABAC, policy-as-data, scope, or temporal validity, name that missing abstraction and address it. The "just one more role" requests stop because the abstraction absorbed the underlying need.
+
+### Secondary Illustration: Perfect Contract
+
+The same shape appears in contract administration.
+
+```text
+"This contract is perfect. Every clause is internally consistent."
+```
+
+That can still fail externally. The contract may be so internally constrained that it is unusable by vendors, impossible to administer, or incompatible with the actual approval workflow. Internal coherence was verified by adding clauses, but each clause added edges to the interaction graph.
+
+The void is not "write a better clause." The void may be the missing external utility model: who must execute the contract, under what operational constraints, with what failure modes?
+
+This is the same principle in another domain: local coherence can be purchased at the cost of integration.
+
+### Why This Is The Centerpiece
+
+- **Universal**: every developer, sysadmin, PM, and security reviewer has lived this moment.
+- **Predictive**: count `k`, estimate `rho`, and check whether `rho * (k - 1)` is near 1.
+- **Falsifiable**: if role 21 is truly a 10-minute change when `rho * (k - 1) > 0.9`, the prediction fails.
+- **Non-blaming**: the manager is not the failure mode. The geometry is counterintuitive without the framework.
+
+### Connections
+
+- **Framework primitives**: [claims](Glossary#claims), [fibers](Glossary#fibers), [anti-masking](Glossary#anti-masking), [voids](Glossary#voids), [channel fraction](Glossary#channel-fraction).
+- **Paper sections**: [[Hypothesis-Surface-Basics]], [[Directed-Integration-under-Observer-Bounds#the-forcing-condition]], [[Hypothesis-Surface-Basics#voids]].
+- **Formula route**: [[Wiki-Index#formula-index]] and [[Directed-Integration-under-Observer-Bounds#the-forcing-condition]].
+- **Same principle**: [[Worked-Examples#secondary-illustration-perfect-contract]].
+
+### One-Line Takeaway
+
+> "Just one more" is honest only at low `rho`. At high `rho`, the right answer is: first, integrate the void.
 
 ---
 

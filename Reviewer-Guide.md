@@ -23,7 +23,7 @@ flowchart LR
 - **Measured quantities**: [[Implementation-Notes#diagnostics]], then [[Glossary#diagnostics]].
 - **Formula sources**: [[Wiki-Index#formula-index]].
 - **Section 7 companion references**: [[Reference-Companion-Map]].
-- **Concrete examples**: [[Worked-Examples]].
+- **Concrete examples**: [[Worked-Examples#worked-example-just-adding-one-role]], then [[Worked-Examples]].
 - **Falsification hooks**: [[Implementation-Notes#falsification-hooks]].
 - **Claim-by-claim evidence**: [[Claim-Evidence-Map]].
 
@@ -80,7 +80,7 @@ The wiki separates the formal account from the instrumented pipeline. See [[Math
 
 **Concern: Are the examples cherry-picked?**
 
-The worked examples are explanatory calculations, not evidence claims. They cite the relevant paper equations and propositions. See [[Worked-Examples]].
+The worked examples are explanatory calculations, not evidence claims. The role example gives a falsifiable sniff test for Eq. `eq:k-scaling`; the other examples cite the relevant paper equations and propositions. See [[Worked-Examples#worked-example-just-adding-one-role]] and [[Worked-Examples]].
 
 **Concern: What is falsifiable?**
 
@@ -91,6 +91,6 @@ The paper gives mechanism-level falsification hooks: anti-masking should prevent
 ## Fast Review Path
 
 1. Read [[Hypothesis-Surface-Basics]] for the object.
-2. Read [[Directed-Integration-under-Observer-Bounds]] for the forcing law.
-3. Read [[Worked-Examples]] for concrete formula behavior.
+2. Read [[Worked-Examples#worked-example-just-adding-one-role]] for the practical forcing-law intuition.
+3. Read [[Directed-Integration-under-Observer-Bounds]] for the formal forcing law.
 4. Read [[Implementation-Notes]] for what the deterministic pipeline actually tracks.

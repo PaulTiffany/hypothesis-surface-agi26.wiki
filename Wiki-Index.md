@@ -35,7 +35,7 @@ flowchart TD
 - [[Directed-Integration-under-Observer-Bounds]]: feasibility cliff, channels, and transport.
 - [[Fuzzy-FTC-and-Observer-Bounds]]: the "dual but not inverse" result.
 - [MaxEnt Sampling](Gibbs-Sampling-and-Anti-Masking): Jaynes MaxEnt distribution and anti-masking connection.
-- [[Worked-Examples]]: concrete calculations before returning to theory.
+- [[Worked-Examples]]: centerpiece role example and concrete calculations before returning to theory.
 - [[Glossary]]: quick term and symbol reference.
 
 ---
@@ -44,6 +44,7 @@ flowchart TD
 
 - **Anti-masking**: [[Hypothesis-Surface-Basics#2-anti-masking]], then [[Worked-Examples#example-2-anti-masking]].
 - **Claim-fiber pair**: [[Hypothesis-Surface-Basics#the-basic-object]], then [[Worked-Examples#example-1-confidence-propagation]].
+- **Just one more role**: [[Worked-Examples#worked-example-just-adding-one-role]], then [[Directed-Integration-under-Observer-Bounds#the-forcing-condition]].
 - **Certificate classification**: [[Hypothesis-Surface-Basics#3-certificate-classification]], then [[Implementation-Notes#invariant-checks]].
 - **Feasibility cliff**: [[Directed-Integration-under-Observer-Bounds#the-forcing-condition]], then [[Worked-Examples#example-3-the-feasibility-cliff]].
 - **Channel formation**: [[Directed-Integration-under-Observer-Bounds#channel-formation]], then [[Mathematics#topic-reference]].
@@ -79,7 +80,7 @@ flowchart TD
 
 **Reading the PDF section by section?** Use [[Paper-Map]].
 
-**Need the dense math translated?** Read [[Mathematics]], then [[Directed-Integration-under-Observer-Bounds]], then [[Fuzzy-FTC-and-Observer-Bounds]].
+**Need the dense math translated?** Start with [[Worked-Examples#worked-example-just-adding-one-role]], then read [[Mathematics]], [[Directed-Integration-under-Observer-Bounds]], and [[Fuzzy-FTC-and-Observer-Bounds]].
 
 **Need evidence hooks for review?** Read [[Reviewer-Guide]], then [[Worked-Examples]].
 

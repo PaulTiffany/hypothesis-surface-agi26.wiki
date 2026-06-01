@@ -22,10 +22,10 @@ flowchart TD
 Read:
 
 1. [[Home#one-sentence-thesis]]
-2. [[Hypothesis-Surface-Basics#the-three-invariants]]
-3. [[Worked-Examples#example-3-the-feasibility-cliff]]
+2. [[Worked-Examples#worked-example-just-adding-one-role]]
+3. [[Hypothesis-Surface-Basics#the-three-invariants]]
 
-You will understand the core claim: bounded agents cannot differentiate forever, so integration needs invariants.
+You will understand the core claim: bounded agents cannot keep saying "just one more" forever, so integration needs invariants.
 
 ---
 
@@ -35,9 +35,9 @@ Read:
 
 1. [[Hypothesis-Surface-Basics]]
 2. [[Directed-Integration-under-Observer-Bounds]]
-3. [[Worked-Examples#example-index]]
+3. [[Worked-Examples#worked-example-just-adding-one-role]]
 
-You will understand claims, fibers, voids, anti-masking, the feasibility cliff, and the basic numerical examples.
+You will understand claims, fibers, voids, anti-masking, the feasibility cliff, and why the role example is a practical sniff test.
 
 ---
 

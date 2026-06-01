@@ -29,7 +29,7 @@ flowchart TD
 
 - Explanation: [[Directed-Integration-under-Observer-Bounds#the-forcing-condition]].
 - Evidence hook: Eq. `eq:k-scaling` and the critical value `rho = 1 / (k - 1)`.
-- Worked example: [[Worked-Examples#example-3-the-feasibility-cliff]].
+- Worked example: [[Worked-Examples#worked-example-just-adding-one-role]], then [[Worked-Examples#example-3-the-feasibility-cliff]].
 - Falsification angle: find inputs where the predicted cliff does not raise integration cost under bounded resources.
 
 **Claim 2: A claim must carry a fiber.**
@@ -43,7 +43,7 @@ flowchart TD
 
 - Explanation: [[Hypothesis-Surface-Basics#2-anti-masking]] and [Anti-masking is load-bearing](Gibbs-Sampling-and-Anti-Masking#anti-masking-is-load-bearing).
 - Evidence hook: Eq. `eq:anti-masking`, masking rate `mu`, and the ablation where anti-masking is disabled.
-- Worked example: [[Worked-Examples#example-2-anti-masking]].
+- Worked example: [[Worked-Examples#worked-example-just-adding-one-role]], then [[Worked-Examples#example-2-anti-masking]].
 - Falsification angle: show stable integration with overconfident emissions, or show `mu = 0` failing to improve integration behavior.
 
 **Claim 4: Certificates and voids generate research actions.**

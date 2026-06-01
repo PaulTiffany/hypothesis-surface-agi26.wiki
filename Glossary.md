@@ -18,18 +18,22 @@ flowchart TD
     S --> D[Diagnostics]
 ```
 
+<a id="anti-masking"></a>
 **Anti-masking**
 
 The invariant that expressed confidence cannot exceed internal confidence by more than a tolerance. The system may hedge but may not bluff.
 
+<a id="certificates"></a>
 **Certificate**
 
 A typed record that an impossibility or obstruction has been detected.
 
+<a id="claims"></a>
 **Claim**
 
 An assertion represented as a vertex or object on the hypothesis surface.
 
+<a id="claim-fiber-pair"></a>
 **Claim-fiber pair**
 
 The basic unit of the surface: a claim together with its epistemic record.
@@ -42,6 +46,8 @@ The operation of decomposing a domain into claims, interactions, conflicts, and 
 
 A direction in claim space where integration can proceed coherently under bounded resources.
 
+<a id="fibers"></a>
+<a id="fiber"></a>
 **Fiber**
 
 The epistemic record attached to a claim. In the paper it includes confidence `sigma`, resolution `r`, and witness set `W`.
@@ -58,10 +64,12 @@ Claims with sufficiently strong support.
 
 A typed epistemic workspace that tracks claims, fibers, conflicts, certificates, voids, and generated hypotheses.
 
+<a id="integration"></a>
 **Integration**
 
 The operation of assembling local claim information into a coherent surface under invariants.
 
+<a id="masking-rate"></a>
 **Masking rate (`mu`)**
 
 The fraction of emitted hypotheses whose expressed confidence exceeds internal confidence by more than tolerance.
@@ -86,6 +94,7 @@ The irreducible trace left because bounded integration and differentiation are n
 
 A structural obstruction that cannot be dissolved merely by adding more evidence inside the current framing.
 
+<a id="voids"></a>
 **Void**
 
 A structured gap in the surface. A void is an unknown located by neighboring claims and weak fibers.
@@ -141,6 +150,11 @@ The claim interaction matrix. It records claim-on-claim interference.
 **`T_t`**
 
 The channel projector. It identifies directions where coherent integration can proceed.
+
+<a id="channel-fraction"></a>
+**Channel fraction (`f_c`)**
+
+The local near-cliff fraction of claim combinations along which productive integration remains feasible. In the paper's approximation, `f_c` scales like `1 / k` near the feasibility cliff.
 
 **`J_T`**
 

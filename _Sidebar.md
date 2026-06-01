@@ -13,6 +13,7 @@
 - [[Reference-Companion-Map]]
 - [[Implementation-Notes]]
 - [[Worked-Examples]]
+- [[Worked-Examples#worked-example-just-adding-one-role]]
 
 ### Theory
 - [[Mathematics]]
@@ -29,6 +30,7 @@
 - [[Worked-Examples#example-index]]
 
 ### Quick Jumps
+- [[Worked-Examples#worked-example-just-adding-one-role]]
 - [[Hypothesis-Surface-Basics#the-three-invariants]]
 - [[Directed-Integration-under-Observer-Bounds#the-forcing-condition]]
 - [MaxEnt form](Gibbs-Sampling-and-Anti-Masking#the-maxent-form)

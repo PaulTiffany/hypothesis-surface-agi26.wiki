@@ -46,10 +46,10 @@ This is the compact route. For a richer route by role, see [[Reader-Guide]].
 Read these first if you want the idea without the formal machinery.
 
 - [[Hypothesis-Surface-Basics]]
+- [[Worked-Examples#worked-example-just-adding-one-role]]
 - [[Glossary]]
-- [[Worked-Examples]]
 
-You should come away knowing what the surface contains, why every claim needs a fiber, and how voids become research questions.
+You should come away knowing what the surface contains, why every claim needs a fiber, why "just one more" can hit a cliff, and how voids become research questions.
 
 ### Stage 2: The Forcing Law
 
@@ -105,7 +105,7 @@ The central loop is simple: extract claims, attach epistemic status, find confli
 - [[Directed-Integration-under-Observer-Bounds]]: feasibility cliff, channels, and transport.
 - [[Fuzzy-FTC-and-Observer-Bounds]]: observer-bounded residue.
 - [MaxEnt Sampling](Gibbs-Sampling-and-Anti-Masking): sampling transition and confidence honesty.
-- [[Worked-Examples]]: numerical examples and traces.
+- [[Worked-Examples]]: centerpiece role example, numerical examples, and traces.
 - [[Glossary]]: terms and symbols.
 
 ---

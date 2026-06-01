@@ -47,7 +47,7 @@ Read [[Hypothesis-Surface-Basics#voids]] for the intuition, [[Implementation-Not
 
 **Section 4.1: The Forcing Condition**
 
-Read [[Directed-Integration-under-Observer-Bounds#the-forcing-condition]], then [[Worked-Examples#example-3-the-feasibility-cliff]].
+Read [[Worked-Examples#worked-example-just-adding-one-role]] first for the intuition, then [[Directed-Integration-under-Observer-Bounds#the-forcing-condition]] and [[Worked-Examples#example-3-the-feasibility-cliff]].
 
 **Section 4.2: Claim Interaction Geometry**
 
