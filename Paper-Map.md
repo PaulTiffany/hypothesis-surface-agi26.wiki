@@ -75,7 +75,7 @@ Read [[Reviewer-Guide#evidence-hooks]] and [[Implementation-Notes#diagnostics]] 
 
 **Section 7: Discussion**
 
-Read [[Reader-Guide#theory-route]] if you want the integrated theory path, or [[Glossary]] if a discussion term is overloaded.
+Read [[Reference-Companion-Map]] for the Section 7 cite pairs. Then use [[Reader-Guide#theory-route]] if you want the integrated theory path, or [[Glossary#discussion-terms]] if a discussion term is overloaded.
 
 ---
 

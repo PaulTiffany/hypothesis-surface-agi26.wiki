@@ -3,7 +3,7 @@
 > **Quick Scan**
 > **Purpose**: Surface the paper's claims, evidence hooks, and likely review questions.
 > **Use when**: You are assessing novelty, rigor, implementation fit, or falsifiability.
-> **Best companion pages**: [[Claim-Evidence-Map]], [[Mathematics]], [[Worked-Examples]], [[Implementation-Notes]].
+> **Best companion pages**: [[Claim-Evidence-Map]], [[Reference-Companion-Map]], [[Mathematics]], [[Worked-Examples]], [[Implementation-Notes]].
 
 ---
 
@@ -22,6 +22,7 @@ flowchart LR
 - **Forced integration**: [[Directed-Integration-under-Observer-Bounds#the-forcing-condition]].
 - **Measured quantities**: [[Implementation-Notes#diagnostics]], then [[Glossary#diagnostics]].
 - **Formula sources**: [[Wiki-Index#formula-index]].
+- **Section 7 companion references**: [[Reference-Companion-Map]].
 - **Concrete examples**: [[Worked-Examples]].
 - **Falsification hooks**: [[Implementation-Notes#falsification-hooks]].
 - **Claim-by-claim evidence**: [[Claim-Evidence-Map]].
@@ -49,6 +50,21 @@ For a direct claim-to-evidence route, use [[Claim-Evidence-Map]].
 - **Transport behavior**: [[Worked-Examples#example-4-directed-vs-diffusive-transport]]. Inspect Proposition `prop:transport` and the cycle sweep.
 - **Gibbs transition**: [[Gibbs-Sampling-and-Anti-Masking]]. Inspect Proposition `prop:gibbs` and finite-temperature study.
 - **Observer residue**: [[Fuzzy-FTC-and-Observer-Bounds]]. Inspect Figure 2, Theorem 1, and the companion proof.
+- **Discussion anchors**: [[Reference-Companion-Map]]. Inspect the Section 7 cite pairs before treating the discussion paragraphs as loose analogy.
+
+---
+
+## Section 7 Reference Companions
+
+The Section 7 trade names are intentionally paired with companion sources. The trade references preserve lineage; the companions give reviewers a source to inspect for the exact claim being used.
+
+Use [[Reference-Companion-Map#section-7-cite-pairs]] for:
+
+- `goertzel2010cosmist` + `goertzel2014cognitive` + `more2013transhumanist`: cognitive synergy and obsolete-the-dilemma framing.
+- `deutsch2011infinity` + `elton2020deutsch`: hard-to-vary redefinitions.
+- `kisliuk1998seize` + `hill2002kisliukreview`: reflexive ethnomusicography.
+- `cummings2025hidden` + `milan2016data`: data activism.
+- `hughes2004citizen` + `hughes2012politics`: democratic or technoprogressive governance.
 
 ---
 

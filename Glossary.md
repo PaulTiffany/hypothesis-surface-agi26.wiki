@@ -92,6 +92,30 @@ A structured gap in the surface. A void is an unknown located by neighboring cla
 
 ---
 
+## Discussion Terms
+
+**Cognitive synergy**
+
+The integration of heterogeneous cognitive mechanisms so that their coordination produces capabilities no component supplies alone. In Section 7, `goertzel2014cognitive` supports the claim that dilemmas can become generative interfaces rather than mere tradeoffs.
+
+**Data activism**
+
+The use of data practices to contest what is measured, whose knowledge counts, and which absences become visible. In surface terms, data activism turns missing knowledge into void cartography. See `milan2016data` with `cummings2025hidden`.
+
+**Hard-to-vary criterion**
+
+A test for explanation quality: a proposed reframing should become more constrained, not easier to change arbitrarily. In Section 7, `elton2020deutsch` is the academic companion to `deutsch2011infinity`.
+
+**Reflexive ethnomusicography**
+
+An ethnographic stance where the observer's participation and position are part of the knowledge being produced. In this wiki's terms, it is a cultural example of observer residue. See `kisliuk1998seize` with `hill2002kisliukreview`.
+
+**Technoprogressive**
+
+A governance-first transhumanist position: technological transformation should be constrained by democratic control, public access, and social accountability. See `hughes2004citizen` with `hughes2012politics`.
+
+---
+
 ## Diagnostics
 
 **`rho_hat`**

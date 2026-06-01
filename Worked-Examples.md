@@ -17,6 +17,7 @@ flowchart TD
     D --> E[Compute Gibbs weights]
     E --> F[Interpret residue]
     F --> G[Run one cycle]
+    G --> H[Trace cite pairs]
 ```
 
 - [[Worked-Examples#example-1-confidence-propagation]]: conclusions cannot outrun their weakest premises.
@@ -26,6 +27,7 @@ flowchart TD
 - [[Worked-Examples#example-5-gibbs-weights]]: finite temperature explores without going uniform.
 - [[Worked-Examples#example-6-fuzzy-ftc-residue]]: integration leaves a productive trace.
 - [[Worked-Examples#example-7-one-cycle-through-the-surface]]: claims become fibers, voids, certificates, and hypotheses.
+- [[Worked-Examples#example-8-section-7-cite-pair-trace]]: discussion references become operational surface claims.
 
 ---
 
@@ -324,9 +326,57 @@ This is the wiki's core operational picture: integration does not pretend to kno
 
 ---
 
+## Example 8: Section 7 Cite-Pair Trace
+
+This example shows how to read one of the discussion paragraphs without treating it as a loose analogy.
+
+Start with the local paper claim:
+
+```text
+Dilemmas are generative interfaces making integration possible.
+```
+
+The citation pair does two jobs:
+
+```text
+lineage source: goertzel2010cosmist, more2013transhumanist
+companion anchor: goertzel2014cognitive
+```
+
+Now translate the sentence into surface terms:
+
+```text
+dilemma = conflict-dense local surface
+obsolete the dilemma = redefine the surface so the conflict no longer blocks integration
+cognitive synergy = heterogeneous mechanisms coordinating through the shared surface
+```
+
+The hard-to-vary pair then checks the redefinition:
+
+```text
+lineage source: deutsch2011infinity
+companion anchor: elton2020deutsch
+test: does the new framing constrain future claims, or can it be varied freely?
+```
+
+The operational reading is:
+
+```text
+If a redefinition names a void, preserves fibers, lowers masking, and generates testable hypotheses,
+then it is doing surface work.
+
+If it only restates the dilemma in nicer language,
+then it fails the anti-masking and hard-to-vary checks.
+```
+
+The same trace applies to the other Section 7 pairs in [[Reference-Companion-Map#section-7-cite-pairs]]: the reference pair should end at a surface operation, not a decorative comparison.
+
+---
+
 ## See Also
 
 - [[Hypothesis-Surface-Basics]]
 - [[Directed-Integration-under-Observer-Bounds]]
 - [[Gibbs-Sampling-and-Anti-Masking]]
+- [[Reference-Companion-Map]]
 

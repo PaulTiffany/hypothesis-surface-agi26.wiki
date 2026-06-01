@@ -10,6 +10,7 @@
 ### Reader Paths
 - [[Reviewer-Guide]]
 - [[Claim-Evidence-Map]]
+- [[Reference-Companion-Map]]
 - [[Implementation-Notes]]
 - [[Worked-Examples]]
 
@@ -21,6 +22,7 @@
 
 ### Reference
 - [[Glossary]]
+- [[Reference-Companion-Map#section-7-cite-pairs]]
 - [[Paper-Map#section-map]]
 - [[Claim-Evidence-Map#claims-and-evidence]]
 - [[Wiki-Index#page-catalog]]

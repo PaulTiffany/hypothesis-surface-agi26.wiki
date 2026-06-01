@@ -18,6 +18,7 @@ flowchart TD
     E --> F[Voids + certificates]
     F --> G[Hypotheses]
     E --> H[Sampling transition]
+    E --> I[Boundary examples]
 ```
 
 ---
@@ -72,6 +73,13 @@ flowchart TD
 - Evidence hook: Proposition `prop:gibbs`, Eq. `eq:gibbs`, and finite-temperature behavior.
 - Worked example: [[Worked-Examples#example-5-gibbs-weights]].
 - Falsification angle: show greedy ranking never saturates, or finite-temperature sampling is uniformly worse across domains and seeds.
+
+**Claim 8: Section 7 boundary examples instantiate the surface dynamics.**
+
+- Explanation: [[Reference-Companion-Map#how-to-read-the-section-7-move]].
+- Evidence hook: Section 7 cite pairs for cognitive synergy, hard-to-vary explanation, reflexive ethnomusicography, data activism, and technoprogressive governance.
+- Worked example: [[Worked-Examples#example-8-section-7-cite-pair-trace]].
+- Falsification angle: show that a discussion example does not map back to integration, voids, residue, anti-masking, or observer bounds.
 
 ---
 

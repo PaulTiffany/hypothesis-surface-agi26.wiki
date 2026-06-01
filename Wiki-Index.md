@@ -19,6 +19,7 @@ flowchart TD
     M --> F[Fuzzy FTC]
     M --> G[Gibbs Sampling]
     I --> W[Worked Examples]
+    I --> C[Reference Companion Map]
     I --> L[Glossary]
 ```
 
@@ -27,6 +28,7 @@ flowchart TD
 - [[Claim-Evidence-Map]]: major claims linked to evidence hooks and examples.
 - [[Reader-Guide]]: reading paths by time budget and background.
 - [[Reviewer-Guide]]: claims, evidence hooks, risks, and falsification checks.
+- [[Reference-Companion-Map]]: Section 7 cite pairs, trade-lineage sources, and academic companion anchors.
 - [[Implementation-Notes]]: deterministic pipeline shape and state objects.
 - [[Hypothesis-Surface-Basics]]: claims, fibers, voids, and invariants in plain language.
 - [[Mathematics]]: formal components in one place.
@@ -48,6 +50,9 @@ flowchart TD
 - **Directed transport**: [[Directed-Integration-under-Observer-Bounds#directed-vs-diffusive-transport]], then [[Worked-Examples#example-4-directed-vs-diffusive-transport]].
 - **Fuzzy FTC residue**: [[Fuzzy-FTC-and-Observer-Bounds]], then [[Worked-Examples#example-6-fuzzy-ftc-residue]].
 - **Gibbs sampling**: [[Gibbs-Sampling-and-Anti-Masking#the-gibbs-form]], then [[Worked-Examples#example-5-gibbs-weights]].
+- **Cognitive synergy**: [[Reference-Companion-Map#section-7-cite-pairs]], then [[Glossary#discussion-terms]].
+- **Hard-to-vary criterion**: [[Reference-Companion-Map#section-7-cite-pairs]], then [[Worked-Examples#example-8-section-7-cite-pair-trace]].
+- **Data activism**: [[Reference-Companion-Map#section-7-cite-pairs]], then [[Hypothesis-Surface-Basics#voids]].
 - **Masking rate `mu`**: [[Glossary#diagnostics]], then [[Reviewer-Guide#what-to-check-first]].
 - **Voids**: [[Hypothesis-Surface-Basics#voids]], then [[Implementation-Notes#pipeline-loop]].
 - **Full surface cycle**: [[Worked-Examples#example-7-one-cycle-through-the-surface]].
@@ -79,5 +84,7 @@ flowchart TD
 **Need evidence hooks for review?** Read [[Reviewer-Guide]], then [[Worked-Examples]].
 
 **Need claim-by-claim support?** Read [[Claim-Evidence-Map]].
+
+**Need Section 7 source support?** Read [[Reference-Companion-Map]].
 
 **Need implementation shape?** Read [[Implementation-Notes]], then [[Gibbs-Sampling-and-Anti-Masking]].
