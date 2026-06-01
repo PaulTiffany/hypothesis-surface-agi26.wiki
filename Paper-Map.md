@@ -49,19 +49,27 @@ Read [[Hypothesis-Surface-Basics#voids]] for the intuition, [[Implementation-Not
 
 Read [[Directed-Integration-under-Observer-Bounds#the-forcing-condition]], then [[Worked-Examples#example-3-the-feasibility-cliff]].
 
-**Section 4.2: Resource-Bounded Selection**
+**Section 4.2: Claim Interaction Geometry**
 
 Read [[Directed-Integration-under-Observer-Bounds#channel-formation]] and [[Mathematics#topic-reference]].
 
-**Section 4.3: Directed Transport and Irreversibility**
+**Section 4.3: Resource-Bounded Selection**
+
+Read [[Directed-Integration-under-Observer-Bounds#channel-formation]] for the channel intuition, then [[Mathematics#topic-reference]] for the formal object list.
+
+**Section 4.4: Directed Transport and Epistemic Irreversibility**
 
 Read [[Directed-Integration-under-Observer-Bounds#directed-vs-diffusive-transport]], then [[Worked-Examples#example-4-directed-vs-diffusive-transport]].
 
-**Section 4.4: Forcing toward Coherent Sampling**
+**Section 4.5: Forcing toward Coherent Sampling**
 
 Read [MaxEnt Sampling](Gibbs-Sampling-and-Anti-Masking), then [[Worked-Examples#example-5-maxent-weights]].
 
-**Section 4.5: The Fuzzy Fundamental Theorem**
+**Section 4.6: Diagnostic Symmetry**
+
+Read [[Implementation-Notes#diagnostics]] and [[Glossary#diagnostics]] for `rho_hat`, `mu`, and `chi`.
+
+**Section 4.7: The Fuzzy Fundamental Theorem**
 
 Read [[Fuzzy-FTC-and-Observer-Bounds]], then [[Worked-Examples#example-6-fuzzy-ftc-residue]].
 

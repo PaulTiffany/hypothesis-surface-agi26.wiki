@@ -77,7 +77,7 @@ The paper represents claim interactions with a matrix:
 Gamma_tilde = G_t G_t^T
 ```
 
-Formula source: main paper, Section 4.1 / Eq. `eq:gram`.
+Formula source: main paper, Section 4.2 / Eq. `eq:gram`.
 
 This matrix records how claims interfere. From it, the paper defines a channel projector:
 
@@ -85,7 +85,7 @@ This matrix records how claims interfere. From it, the paper defines a channel p
 T_t = G_t^T Gamma_tilde^+ G_t
 ```
 
-Formula source: main paper, Section 4.1 / Eq. `eq:channel`.
+Formula source: main paper, Section 4.2 / Eq. `eq:channel`.
 
 Plain-language translation:
 
@@ -103,7 +103,7 @@ The cumulative transport is:
 J_T = sum_{t=0}^{T-1} Delta z_t
 ```
 
-Formula source: main paper, Section 4.3 / Eq. `eq:current`.
+Formula source: main paper, Section 4.4 / Eq. `eq:current`.
 
 If the channels are stable, the steps point in roughly the same direction:
 
@@ -121,7 +121,7 @@ If the channels are unstable, the steps scatter and cancel:
 
 That is diffusive transport.
 
-Formula source for the ballistic/diffusive scaling distinction: main paper, Section 4.3, Proposition `prop:transport`.
+Formula source for the ballistic/diffusive scaling distinction: main paper, Section 4.4, Proposition `prop:transport`.
 
 The invariants maintain the channel regime:
 

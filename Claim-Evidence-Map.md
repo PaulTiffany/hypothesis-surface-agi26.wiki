@@ -63,7 +63,7 @@ flowchart TD
 **Claim 6: Differentiation and integration are dual but not inverse.**
 
 - Explanation: [[Fuzzy-FTC-and-Observer-Bounds]].
-- Evidence hook: Figure 2 and Theorem 1 in paper Section 4.5.
+- Evidence hook: Figure 2 and Theorem 1 in paper Section 4.7.
 - Worked example: [[Worked-Examples#example-6-fuzzy-ftc-residue]].
 - Falsification angle: show exact recovery under bounded observation with no observer residual.
 

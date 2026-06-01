@@ -2,7 +2,7 @@
 
 > **Quick Scan**
 > **Core question**: Why are differentiation and integration dual but not inverse?
-> **Paper section**: The Fuzzy Fundamental Theorem.
+> **Paper section**: Section 4.7, The Fuzzy Fundamental Theorem.
 > **Main intuition**: A bounded observer loses information during integration. Re-differentiating an integrated state recovers the original structure plus a residual, not the original exactly.
 
 ---
@@ -48,7 +48,7 @@ The paper's theorem says, informally:
 differentiate(integrate(state)) = original structure + observer residual
 ```
 
-Formula source: main paper, Section 4.5, Figure 2 / Theorem 1 ("Fuzzy Fundamental Theorem, Part 1; curve-local, reduced"). The full proof is cited there as the companion manuscript.
+Formula source: main paper, Section 4.7, Figure 2 / Theorem 1 ("Fuzzy Fundamental Theorem, Part 1; curve-local, reduced"). The full proof is cited there as the companion manuscript.
 
 That residual is not just an error term. It is the price of bounded agency.
 
@@ -113,7 +113,7 @@ D(I(D(S0))):
     - the surface now has a research direction.
 ```
 
-Notation source: illustrative shorthand for the differentiation and integration operators discussed in main paper Section 4.5 and Figure 2.
+Notation source: illustrative shorthand for the differentiation and integration operators discussed in main paper Section 4.7 and Figure 2.
 
 The second differentiation does not return the original untouched state. It returns the original plus the trace of integration.
 

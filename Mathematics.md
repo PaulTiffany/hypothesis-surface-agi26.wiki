@@ -70,10 +70,12 @@ Focus: why a residual remains and why sampling becomes necessary.
 - **Anti-masking** (Section 3.2): how the system prevents overstatement.
 - **Void cartography** (Section 3.3): how gaps become research actions.
 - **Forcing condition** (Section 4.1): why conflict makes endless differentiation too expensive.
-- **Channel projector** (Section 4.1): where integration can still proceed.
-- **Directed transport** (Section 4.3): how stable channels accumulate progress.
-- **MaxEnt sampling** (Section 4.4): why greedy integration eventually gives way to Gibbs-like finite-temperature sampling.
-- **Fuzzy FTC** (Section 4.5): why bounded observation leaves residue.
+- **Claim interaction geometry** (Section 4.2): how claim interference defines the channel projector.
+- **Resource-bounded selection** (Section 4.3): why near-singular claim combinations are attenuated.
+- **Directed transport** (Section 4.4): how stable channels accumulate progress.
+- **MaxEnt sampling** (Section 4.5): why greedy integration eventually gives way to Gibbs-like finite-temperature sampling.
+- **Diagnostic symmetry** (Section 4.6): how `rho_hat` and `mu` bracket the epistemic cycle.
+- **Fuzzy FTC** (Section 4.7): why bounded observation leaves residue.
 
 ---
 

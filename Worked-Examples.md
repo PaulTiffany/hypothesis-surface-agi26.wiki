@@ -160,7 +160,7 @@ T = 8 steps
 ||J_T|| approximately sqrt(8) = 2.83
 ```
 
-Formula source: worked illustration of main paper Section 4.3, Proposition `prop:transport`.
+Formula source: worked illustration of main paper Section 4.4, Proposition `prop:transport`.
 
 Both runs used eight steps. The difference is whether the surface preserved direction.
 
@@ -184,7 +184,7 @@ The Jaynes MaxEnt distribution has a Gibbs-like exponential form:
 p(h) = exp(beta * IG(h)) / Z
 ```
 
-Formula source: main paper, Section 4.4, Proposition `prop:gibbs` / Eq. `eq:gibbs`, using the Jaynes 1957 maximum-entropy characterization cited there.
+Formula source: main paper, Section 4.5, Proposition `prop:gibbs` / Eq. `eq:gibbs`, using the Jaynes 1957 maximum-entropy characterization cited there.
 
 At `beta = 5`:
 
@@ -232,7 +232,7 @@ Differentiate again:
 D(I(D(S0))) = original claim structure + integration residue
 ```
 
-Notation source: illustrative shorthand for main paper Section 4.5, Figure 2 / Theorem 1.
+Notation source: illustrative shorthand for main paper Section 4.7, Figure 2 / Theorem 1.
 
 The residue includes what the bounded observer did while integrating:
 
