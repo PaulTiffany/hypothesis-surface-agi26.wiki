@@ -57,7 +57,7 @@ These are not part of the five Section 7 trade-companion pairs, but they are use
 
 | Anchor | Where it appears | Why it matters |
 |--------|------------------|----------------|
-| `tiffany2026come` | Abstract and the Fuzzy FTC figure note | Points to the companion operational artifact used as the implementation witness. |
+| `tiffany2026come` | Abstract, Fuzzy FTC figure note, and conclusion | Points to the companion operational artifact used as the implementation witness. |
 | `tiffany2026companion` | Supplementary bundle reference | Points to the public companion bundle location. |
 | `jaynes1957information` | Eq. `eq:gibbs`, Section 4.5 | Sources the maximum-entropy characterization behind the Gibbs-like sampling weights. |
 | `dempster1968generalization`, `shafer1976mathematical` | Eq. `eq:sigma-prop`, Section 3.1 | Sources the confidence-propagation analogy through Dempster-Shafer uncertainty handling. |

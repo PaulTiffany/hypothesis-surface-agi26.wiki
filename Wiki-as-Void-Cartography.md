@@ -52,6 +52,27 @@ The wiki therefore does what the paper says a surface should do: locate absences
 
 ---
 
+## Wiki Primitives As Surface Primitives
+
+The mapping is direct:
+
+| Wiki primitive | Framework primitive | Operational role |
+|----------------|---------------------|------------------|
+| Wiki page | Surface region | A bounded area where related claims, formulas, examples, and links are integrated. |
+| Page title | Claim label | The named object readers can navigate to and inspect. |
+| Page body | Fiber | The local evidence record: explanation, formula source, worked example, caveat, and witness link. |
+| Stub or missing page | Void | A located absence: the wiki knows something needs explaining but has not integrated it yet. |
+| Cross-link | Adjacency relation | A typed route from one surface region to another. |
+| Sidebar / index | Projection map | A low-dimensional navigation view of the full surface. |
+| Formula-source note | Witness set | The page names where the formula or claim is grounded in the paper. |
+| Countercase section | Falsification hook | The example states when it should weaken or fail. |
+| Reviewer concern | Boundary condition | A pressure point where the surface must show support, scope, or limitation. |
+| Page revision | Integration step | The surface changes when a void is named, filled, linked, or corrected. |
+
+This is the core meta-example: the wiki is not merely about void cartography; it is a small void-cartography system.
+
+---
+
 ## Surface Trace
 
 The wiki can be read as one surface cycle:
