@@ -14,6 +14,7 @@
 - **Reviewing the submission**: [[Reviewer-Guide]] collects claims, evidence hooks, and falsification checks.
 - **Checking the argument**: [[Claim-Evidence-Map]] links each major claim to evidence and examples.
 - **Seeing the meta-example**: [[Wiki-as-Void-Cartography]] explains the wiki itself as void cartography.
+- **Checking benchmark scope**: [[Benchmarks-and-Cross-Runs]] separates cross-run artifacts from leaderboard claims.
 - **Reading the PDF**: [[Paper-Map]] links each paper section to the right wiki page.
 - **Looking for a topic**: [[Wiki-Index]] maps every page and concept.
 - **Implementing the pipeline**: [[Implementation-Notes]] explains state objects, invariants, and diagnostics.
@@ -99,6 +100,7 @@ The central loop is simple: extract claims, attach epistemic status, find confli
 - [[Paper-Map]]: bridge from paper sections to wiki explanations.
 - [[Claim-Evidence-Map]]: claims tied to evidence hooks and examples.
 - [[Wiki-as-Void-Cartography]]: the wiki itself as a void-cartography artifact.
+- [[Benchmarks-and-Cross-Runs]]: benchmark-facing citations and Come cross-run scope.
 - [[Reader-Guide]]: routes by time budget and role.
 - [[Reviewer-Guide]]: review questions, evidence hooks, and risks.
 - [[Implementation-Notes]]: pipeline state, checks, and diagnostics.

@@ -20,6 +20,7 @@ flowchart TD
     M --> G[MaxEnt Sampling]
     I --> W[Worked Examples]
     I --> V[Wiki as Void Cartography]
+    I --> B2[Benchmarks and Cross-Runs]
     I --> C[Reference Companion Map]
     I --> L[Glossary]
 ```
@@ -30,6 +31,7 @@ flowchart TD
 - [[Reader-Guide]]: reading paths by time budget and background.
 - [[Reviewer-Guide]]: claims, evidence hooks, risks, and falsification checks.
 - [[Wiki-as-Void-Cartography]]: meta-example showing the wiki itself as a void-cartography artifact.
+- [[Benchmarks-and-Cross-Runs]]: benchmark-facing citations, Come cross-runs, and honest scope boundaries.
 - [[Reference-Companion-Map]]: Section 7 cite pairs, trade-lineage sources, and academic companion anchors.
 - [[Implementation-Notes]]: deterministic pipeline shape and state objects.
 - [[Hypothesis-Surface-Basics]]: claims, fibers, voids, and invariants in plain language.
@@ -49,6 +51,7 @@ flowchart TD
 - **Just one more role**: [[Worked-Examples#worked-example-just-adding-one-role]], then [[Directed-Integration-under-Observer-Bounds#the-forcing-condition]].
 - **Countercases**: [[Worked-Examples#mutation-style-countercases]], then [[Implementation-Notes#falsification-hooks]].
 - **Wiki as void cartography**: [[Wiki-as-Void-Cartography]], then [[Hypothesis-Surface-Basics#voids]].
+- **Benchmarks and cross-runs**: [[Benchmarks-and-Cross-Runs]], then [[Implementation-Notes#formal-vs-operational-layer]].
 - **Certificate classification**: [[Hypothesis-Surface-Basics#3-certificate-classification]], then [[Implementation-Notes#invariant-checks]].
 - **Feasibility cliff**: [[Directed-Integration-under-Observer-Bounds#the-forcing-condition]], then [[Worked-Examples#example-3-the-feasibility-cliff]].
 - **Channel formation**: [[Directed-Integration-under-Observer-Bounds#channel-formation]], then [[Mathematics#topic-reference]].
@@ -89,6 +92,8 @@ flowchart TD
 **Need evidence hooks for review?** Read [[Reviewer-Guide]], then [[Worked-Examples]].
 
 **Need the meta-example?** Read [[Wiki-as-Void-Cartography]].
+
+**Need benchmark scope?** Read [[Benchmarks-and-Cross-Runs]].
 
 **Need claim-by-claim support?** Read [[Claim-Evidence-Map]].
 

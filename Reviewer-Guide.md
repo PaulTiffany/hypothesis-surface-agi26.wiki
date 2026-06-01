@@ -3,7 +3,7 @@
 > **Quick Scan**
 > **Purpose**: Surface the paper's claims, evidence hooks, and likely review questions.
 > **Use when**: You are assessing novelty, rigor, implementation fit, or falsifiability.
-> **Best companion pages**: [[Claim-Evidence-Map]], [[Reference-Companion-Map]], [[Wiki-as-Void-Cartography]], [[Mathematics]], [[Worked-Examples]], [[Implementation-Notes]].
+> **Best companion pages**: [[Claim-Evidence-Map]], [[Reference-Companion-Map]], [[Wiki-as-Void-Cartography]], [[Benchmarks-and-Cross-Runs]], [[Mathematics]], [[Worked-Examples]], [[Implementation-Notes]].
 
 ---
 
@@ -25,6 +25,7 @@ flowchart LR
 - **Section 7 companion references**: [[Reference-Companion-Map]].
 - **Concrete examples**: [[Worked-Examples#worked-example-just-adding-one-role]], then [[Worked-Examples#mutation-style-countercases]].
 - **Meta-example**: [[Wiki-as-Void-Cartography]].
+- **Benchmark scope**: [[Benchmarks-and-Cross-Runs]].
 - **Falsification hooks**: [[Implementation-Notes#falsification-hooks]].
 - **Claim-by-claim evidence**: [[Claim-Evidence-Map]].
 
@@ -78,6 +79,10 @@ The implementation lens is mechanism-level: claim extraction, fibers, certificat
 **Concern: Are the mathematical objects implemented directly?**
 
 The wiki separates the formal account from the instrumented pipeline. See [[Mathematics#what-this-is-not]] and [[Implementation-Notes#formal-vs-operational-layer]].
+
+**Concern: Are benchmark citations implying leaderboard claims?**
+
+No. The benchmark-facing artifacts are operational composition checks, not task-score claims. See [[Benchmarks-and-Cross-Runs]].
 
 **Concern: Are the examples cherry-picked?**
 

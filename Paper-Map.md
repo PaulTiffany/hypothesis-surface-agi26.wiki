@@ -79,7 +79,7 @@ Read [[Implementation-Notes]] for state objects, invariant checks, diagnostics, 
 
 **Section 6: Evaluation**
 
-Read [[Reviewer-Guide#evidence-hooks]] and [[Implementation-Notes#diagnostics]] to track what is measured and how evidence connects to the claims.
+Read [[Reviewer-Guide#evidence-hooks]] and [[Implementation-Notes#diagnostics]] to track what is measured and how evidence connects to the claims. Use [[Benchmarks-and-Cross-Runs]] for the benchmark-facing citation scope.
 
 **Section 7: Discussion**
 
